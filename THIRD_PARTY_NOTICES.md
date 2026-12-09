@@ -84,7 +84,7 @@ SOFTWARE.
 
 | 固件 | 源码 | 版权 | 协议 |
 | --- | --- | --- | --- |
-| LOADOUT 中文版 `loadout-tab5-zh-v1.0.0-zh1(-factory).bin` | [cedarlea/loadout-tab5-zh](https://github.com/cedarlea/loadout-tab5-zh)（Fork 自 [0day1day/loadout-tab5](https://github.com/0day1day/loadout-tab5) `2b10182`） | Copyright (c) 2025 M5Stack Technology CO LTD；汉化改动 cedarlea | MIT |
+| LOADOUT 中文版 `loadout-tab5-zh-v1.0.0-zh2(-factory).bin` | [cedarlea/loadout-tab5-zh](https://github.com/cedarlea/loadout-tab5-zh)（Fork 自 [0day1day/loadout-tab5](https://github.com/0day1day/loadout-tab5) `2b10182`） | Copyright (c) 2025 M5Stack Technology CO LTD；汉化与修复 cedarlea | MIT |
 
 该固件额外链接了以下组件，完整清单见 Fork 中的 `THIRD_PARTY_NOTICES.zh-CN.md`（随 Release 附带）：
 

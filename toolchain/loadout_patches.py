@@ -59,6 +59,7 @@ WEB = [
     ("'Upload failed'", "'上传失败'"),
     ("'Password too short'", "'密码太短 (至少 8 个字符)'"),
     ("'Enter home SSID'", "'请输入家庭 Wi-Fi 名称'"),
+    ('httpd_resp_sendstr(req, "AP password too short");', 'httpd_resp_sendstr(req, "热点密码太短 (至少 8 个字符)");'),
 ]
 WEB_CT = ('httpd_resp_set_type(req, "text/html");', 'httpd_resp_set_type(req, "text/html; charset=utf-8");')
 

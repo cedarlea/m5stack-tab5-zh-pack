@@ -2,16 +2,17 @@
 
 把 M5Stack Tab5（ESP32-P4 + ESP32-C6）的自研固件汉化为全中文，并开源这套**可以复用到其他 Tab5 项目**的自动化汉化工具链。
 
-当前版本 **v0.2.0（工段 H0 + H1）**：两套自研固件完成全中文汉化、编译与四重验签；**LOADOUT 启动器**（LVGL 9）完成全中文汉化，在独立 Fork 中发布。
+当前版本 **v0.2.1（工段 H0 + H1 真机验证正式版）**：两套自研固件完成全中文汉化、编译与四重验签；**LOADOUT 启动器**（LVGL 9）完成全中文汉化、真机实测通过并修复 3 个上游 Bug，在独立 Fork 与本仓同步发布正式版。
 
 ### H1：LOADOUT 启动器中文版
 
 | 项目 | 说明 |
 | --- | --- |
 | 仓库 | [cedarlea/loadout-tab5-zh](https://github.com/cedarlea/loadout-tab5-zh)（Fork 自 [0day1day/loadout-tab5](https://github.com/0day1day/loadout-tab5) `2b10182`，MIT） |
-| 固件 | [v1.0.0-zh1 Release](https://github.com/cedarlea/loadout-tab5-zh/releases/tag/v1.0.0-zh1)：factory 整片镜像 + App 镜像（3.55 MiB，四重验签通过；预发布，尚未真机验证） |
+| 固件 | [v1.0.0-zh2 正式版 Release](https://github.com/cedarlea/loadout-tab5-zh/releases/tag/v1.0.0-zh2)：factory 整片镜像 + App 镜像（3.55 MiB，四重验签通过，**已在 Tab5 rev v1.3 真机实测通过**） |
 | 汉化范围 | 主屏 6 卡片、状态栏、锁屏/PIN、全部窗口（启动器/OTA/文件/编辑器/相机/音乐/问 AI/工具箱/设置/Wi-Fi/关于）、HAL 提示、手机网页控制台、`loadout.conf` 模板注释 |
-| 翻译 | 本地 Qwen4 翻译 180 条、0 条回退；16 条人工复核覆盖；网页控制台 21 处由确定性补丁完成 |
+| 实机顺带修复（上游 Bug） | ① 补齐 `WIFI_EVENT_STA_CONNECTED` 启动 DHCP + `ntp.aliyun.com` 自动校时；② 修复 RX-8130 月份寄存器偏移与出厂 `2124` 脏年份拦截；③ 消除 1000 Hz 抢锁 / 66 Hz 读 I2C / 25 Hz 扫描线 / 内部 I2C NACK 冲突，界面大幅提速流畅 |
+| 翻译 | 本地 Qwen4 翻译 180 条、0 条回退；16 条人工复核覆盖；网页控制台 22 处由确定性补丁完成 |
 | 字体 | Noto Sans SC 223 字子集，8 个字号，fallback 到同字号 Montserrat（SIL OFL 1.1） |
 | 汉化数据 | [`l10n/loadout-tab5/`](l10n/loadout-tab5/) |
 
@@ -164,7 +165,7 @@ UTF-8 检查：汉字占 3 字节，所有写中文的 `snprintf` 固定缓冲�
 ## 六、路线图
 
 - [x] **H0** 工具链 + 两套自研固件全中文（v0.1.0）
-- [x] **H1** LOADOUT 启动器汉化（ESP-IDF 5.4 + LVGL 9 字体 fallback 子集，v0.2.0）
+- [x] **H1** LOADOUT 启动器汉化 + 实机验货与上游 Bug 修复（ESP-IDF 5.4 + LVGL 9 字体 fallback 子集，v0.2.1）
 - [ ] **H2** 8 款 MIT/BSL 高频应用汉化（webradio、portable_terminal、devOS、Tab5-OS、tab5-pc、官方 Demo 等）
 - [ ] **H3** AGPL/GPL 项目独立 Fork 汉化（Bruce、OrcSDR、CarPlay-Tab5）
 - [ ] **H4** IDF 6.1 / Rust 小工具与上游 PR
