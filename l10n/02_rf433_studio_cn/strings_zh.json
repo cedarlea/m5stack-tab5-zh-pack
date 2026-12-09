@@ -1,0 +1,363 @@
+{
+  "model": "qwen4-35b-a3b",
+  "generated_at": "2026-12-09 20:49:55",
+  "stats": {
+    "total": 50,
+    "fallback_en": 0,
+    "warnings": 0,
+    "llm_calls": 2,
+    "seconds": 17.9
+  },
+  "entries": [
+    {
+      "id": "src/main.cpp:L61:C18",
+      "en": "Ready: capture a 433MHz signal, type a name on Keyboard, press Enter or SAVE.",
+      "zh": "就绪: 捕获一个 433MHz 信号, 在键盘上输入名称, 按 Enter 或保存.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L102:C44",
+      "en": "SAVE TO SD",
+      "zh": "保存到SD",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L103:C44",
+      "en": "REPLAY RAW",
+      "zh": "回放原始",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L104:C44",
+      "en": "TX TEST",
+      "zh": "TX测试",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L105:C44",
+      "en": "DEL SELECT",
+      "zh": "删除所选",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L107:C44",
+      "en": "NEXT PG >",
+      "zh": "下页 >",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L211:C19",
+      "en": "No captured 433MHz signal to save yet.",
+      "zh": "尚未捕获到可保存的 433MHz 信号.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L216:C19",
+      "en": "Library full (max 32). Delete an item first.",
+      "zh": "信号库已满 (最多 32). 请先删除一项.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L268:C31",
+      "en": "Saved '",
+      "zh": "已保存 '",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L268:C53",
+      "en": "' to /rf433_signals.json",
+      "zh": "' 至 /rf433_signals.json",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L269:C31",
+      "en": "Stored '",
+      "zh": "已存入 '",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L269:C54",
+      "en": "' in RAM (SD offline)",
+      "zh": "' 至 RAM (SD 离线)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L326:C26",
+      "en": "Webhook failed (HTTP ",
+      "zh": "Webhook 失败 (HTTP ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L410:C38",
+      "en": "API TX '",
+      "zh": "API TX '",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L410:C67",
+      "en": "' OK",
+      "zh": "' OK",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L410:C76",
+      "en": "' FAIL",
+      "zh": "' FAIL",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L429:C40",
+      "en": "API TX EV1527 0x%06lX %s",
+      "zh": "API TX EV1527 0x%06lX %s",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L429:C101",
+      "en": "FAIL",
+      "zh": "FAIL",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L452:C13",
+      "en": "Tab5 433MHz RF Studio & Wi-Fi Gateway",
+      "zh": "Tab5 433MHz RF Studio & Wi-Fi 网关",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L458:C18",
+      "en": "IP: %s  ",
+      "zh": "IP: %s  ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L460:C17",
+      "en": "WiFi: OFFLINE  ",
+      "zh": "WiFi: 离线  ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L462:C14",
+      "en": "SD:%s  KB:%s  BAT:%ld%%",
+      "zh": "SD:%s  键盘:%s  电量:%ld%%",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L475:C14",
+      "en": "LIVE OSCILLOSCOPE (RX:G%d TX:G%d)  RX:%lu TX:%lu",
+      "zh": "实时示波器 (RX:G%d TX:G%d)  RX:%lu TX:%lu",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L518:C17",
+      "en": "Press any 433MHz remote button...",
+      "zh": "按下任意 433MHz 遥控器按键...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L528:C22",
+      "en": "EV1527/PT2262  CODE: 0x%06lX",
+      "zh": "EV1527/PT2262  CODE: 0x%06lX",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L531:C22",
+      "en": "Pulse T: ~%lu us  |  RMT Symbols: %u",
+      "zh": "脉宽: ~%lu us  |  RMT 符号数: %u",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L536:C22",
+      "en": "RAW CAPTURE (%u RMT symbols)",
+      "zh": "RAW 捕获 (%u 个 RMT 符号)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L539:C21",
+      "en": "Ready to save as RAW or tap REPLAY RAW.",
+      "zh": "可保存为 RAW 或点按回放 RAW.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L544:C17",
+      "en": "Capture 433MHz -> Name with Keyboard -> Save to SD",
+      "zh": "捕获 433MHz -> 用键盘命名 -> 保存到 SD",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L552:C13",
+      "en": "Signal Name (type on 70-key KB, Enter = Save):",
+      "zh": "信号名称 (在 70 键键盘输入, Enter = 保存):",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L581:C14",
+      "en": "SAVED LIBRARY (%u/%u)  Page %d/%d  [Tap to TX]",
+      "zh": "已存信号库 (%u/%u)  第 %d/%d 页  [点按发射]",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L588:C17",
+      "en": "No signals yet. Capture one or load /rf433_signals.json",
+      "zh": "暂无信号. 请捕获一个或加载 /rf433_signals.json",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L624:C22",
+      "en": "RAW  %u symbols",
+      "zh": "RAW  %u 个符号",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L632:C22",
+      "en": "HOOK: %s",
+      "zh": "钩子: %s",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L637:C21",
+      "en": "Tap card -> Transmit RF433T",
+      "zh": "点按卡片 -> 用 RF433T 发射",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L678:C40",
+      "en": "Replayed captured RAW frame (x3).",
+      "zh": "已回放捕获的 RAW 帧 (x3).",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L678:C78",
+      "en": "RAW replay failed.",
+      "zh": "RAW 回放失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L680:C35",
+      "en": "No captured signal to replay.",
+      "zh": "没有可回放的已捕获信号.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L688:C35",
+      "en": "Sent test EV1527 0xA55A01 on GPIO53.",
+      "zh": "已在 GPIO53 发送测试 EV1527 0xA55A01.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L698:C35",
+      "en": "Deleted '",
+      "zh": "已删除 '",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L702:C35",
+      "en": "Tap a saved card first to select it.",
+      "zh": "请先点按一张已保存的卡片以选中.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L732:C30",
+      "en": "TX '",
+      "zh": "TX '",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L732:C68",
+      "en": "' OK!",
+      "zh": "' OK!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L732:C78",
+      "en": "' FAILED!",
+      "zh": "' FAILED!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L803:C19",
+      "en": "Scanning Wi-Fi (",
+      "zh": "正在扫描 Wi-Fi (",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L803:C83",
+      "en": " profiles)...",
+      "zh": " 个配置)...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L808:C23",
+      "en": "Wi-Fi [",
+      "zh": "Wi-Fi [",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L810:C23",
+      "en": "Wi-Fi offline (local 433 + SD library still fully usable).",
+      "zh": "Wi-Fi 离线 (本地 433 + SD 信号库仍可正常使用).",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L829:C23",
+      "en": "Captured EV1527 signal! Type name & press Enter to save.",
+      "zh": "已捕获 EV1527 信号! 输入名称并按 Enter 保存.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L832:C23",
+      "en": "Captured RAW 433MHz pulse train.",
+      "zh": "已捕获 RAW 433MHz 脉冲串.",
+      "flags": [],
+      "rounds": 1
+    }
+  ]
+}

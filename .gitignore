@@ -1,0 +1,22 @@
+# PlatformIO build output
+.pio/
+build.log
+
+# Release artifacts go to GitHub Releases, never into git history
+dist/
+*.bin
+*.elf
+*.map
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Never commit real device config (Wi-Fi passwords, API keys)
+tab5_config.json

@@ -1,0 +1,30 @@
+{
+  "_comment": "人工复核后的手工译文，优先于 Qwen4 输出生效。(1) 抽取器按规则跳过、但确实显示在屏幕/网页上的字面量，只替换可见文本子串，HTML 标签与 JS 代码保持原样；(2) Qwen4 因术语表保留 TX/OK/RAW 而未翻译的状态词，统一为与 01 工程一致的用语。",
+  "overrides": [
+    {"id": "src/main.cpp:L106:C44", "subs": [["< PREV PG", "< 上一页"]]},
+    {"id": "src/main.cpp:L344:C13", "subs": [["<html>", "<html lang='zh-CN'>"]]},
+    {"id": "src/main.cpp:L346:C13", "subs": [["Tab5 RF433 Gateway", "Tab5 RF433 网关"]]},
+    {"id": "src/main.cpp:L351:C13", "subs": [["433MHz Gateway", "433MHz 网关"], ["Loading...", "加载中..."]]},
+    {"id": "src/main.cpp:L354:C13", "subs": [["'Signals: '", "'信号数: '"], ["' | BAT: '", "' | 电量: '"]]},
+    {"id": "src/main.cpp:L429:C94", "subs": [["OK", "成功"]]},
+    {"id": "src/main.cpp:L463:C23", "subs": [["OK", "正常"]]},
+    {"id": "src/main.cpp:L463:C30", "subs": [["NO", "无"]]},
+    {"id": "src/main.cpp:L463:C49", "subs": [["OK", "在线"]]},
+    {"id": "src/main.cpp:L463:C56", "subs": [["NO", "离线"]]},
+
+    {"id": "src/main.cpp:L104:C44", "subs": [["TX TEST", "发射测试"]]},
+    {"id": "src/main.cpp:L410:C38", "subs": [["API TX '", "API 发射 '"]]},
+    {"id": "src/main.cpp:L410:C67", "subs": [["' OK", "' 成功"]]},
+    {"id": "src/main.cpp:L410:C76", "subs": [["' FAIL", "' 失败"]]},
+    {"id": "src/main.cpp:L429:C40", "subs": [["API TX EV1527 0x%06lX %s", "API 发射 EV1527 0x%06lX %s"]]},
+    {"id": "src/main.cpp:L429:C101", "subs": [["FAIL", "失败"]]},
+    {"id": "src/main.cpp:L452:C13", "subs": [["Tab5 433MHz RF Studio & Wi-Fi Gateway", "Tab5 433MHz 射频工作台 & Wi-Fi 网关"]]},
+    {"id": "src/main.cpp:L528:C22", "subs": [["EV1527/PT2262  CODE: 0x%06lX", "EV1527/PT2262  编码: 0x%06lX"]]},
+    {"id": "src/main.cpp:L536:C22", "subs": [["RAW CAPTURE (%u RMT symbols)", "原始捕获 (%u 个 RMT 符号)"]]},
+    {"id": "src/main.cpp:L539:C21", "subs": [["Ready to save as RAW or tap REPLAY RAW.", "可保存为 RAW, 或点按[回放原始]."]]},
+    {"id": "src/main.cpp:L632:C22", "subs": [["HOOK: %s", "联动: %s"]]},
+    {"id": "src/main.cpp:L732:C30", "subs": [["TX '", "发射 '"]]},
+    {"id": "src/main.cpp:L732:C68", "subs": [["' OK!", "' 成功!"]]},
+    {"id": "src/main.cpp:L732:C78", "subs": [["' FAILED!", "' 失败!"]]}
+  ]
+}

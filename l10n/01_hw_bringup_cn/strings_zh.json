@@ -1,0 +1,330 @@
+{
+  "model": "qwen4-35b-a3b",
+  "generated_at": "2026-12-09 20:48:46",
+  "stats": {
+    "total": 45,
+    "fallback_en": 1,
+    "warnings": 0,
+    "llm_calls": 4,
+    "seconds": 39.3
+  },
+  "entries": [
+    {
+      "id": "src/main.cpp:L36:C28",
+      "en": "Press any key on Tab5 Keyboard...",
+      "zh": "按下 Tab5 键盘任意键...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L39:C18",
+      "en": "Ready. Connect RF433R/T on Grove Port A & Keyboard on Ext.Port1.",
+      "zh": "就绪. 将 RF433R/T 接 Grove Port A, 键盘接 Ext.Port1.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L84:C44",
+      "en": "TX EV1527",
+      "zh": "发射 EV1527",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L85:C44",
+      "en": "REPLAY RX",
+      "zh": "回放接收",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L86:C44",
+      "en": "CLEAR RX",
+      "zh": "清除接收",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L87:C44",
+      "en": "KB RGB LED",
+      "zh": "键盘 RGB LED",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L88:C44",
+      "en": "BEEP TEST",
+      "zh": "蜂鸣测试",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L89:C44",
+      "en": "RESCAN KB",
+      "zh": "重扫键盘",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L112:C19",
+      "en": "Tab5 Keyboard ONLINE at 0x6D (Wire1 GPIO0/1).",
+      "zh": "Tab5 键盘已在线, 地址 0x6D (Wire1 GPIO0/1).",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L114:C19",
+      "en": "Tab5 Keyboard not detected at 0x6D (snap onto Ext.Port1 & tap RESCAN).",
+      "zh": "未在 0x6D 检测到 Tab5 键盘 (请扣紧 Ext.Port1 并点击重新扫描).",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L126:C13",
+      "en": "M5Stack Tab5 Bring-up & RF433 TestBench",
+      "zh": "M5Stack Tab5 开箱自检与 RF433 测试台",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L138:C14",
+      "en": "BAT: %ld%% (%ldmV %ldmA)   IMU: %.2f, %.2f, %.2f   RF TX:G%d RX:G%d   ",
+      "zh": "电量: %ld%% (%ldmV %ldmA)   IMU: %.2f, %.2f, %.2f   RF TX:G%d RX:G%d   ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L148:C18",
+      "en": "KB OK v%u",
+      "zh": "键盘 OK v%u",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L150:C17",
+      "en": "KB OFFLINE",
+      "zh": "键盘离线",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L162:C14",
+      "en": "433.92MHz RMT Oscilloscope  |  RX:%lu  TX:%lu",
+      "zh": "433.92MHz RMT 示波器  |  接收:%lu  发射:%lu",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L220:C17",
+      "en": "Waiting for 433MHz OOK/ASK signal...",
+      "zh": "等待 433MHz OOK/ASK 信号...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L230:C22",
+      "en": "DECODED: %s  (%u-bit)",
+      "zh": "已解码: %s  (%u位)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L233:C22",
+      "en": "CODE: 0x%06lX   Base T: ~%lu us   Symbols: %u",
+      "zh": "编码: 0x%06lX   基础 T: ~%lu us   符号数: %u",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L240:C22",
+      "en": "RAW CAPTURE: %u RMT symbols (non-EV1527 or partial)",
+      "zh": "原始捕获: %u 个 RMT 符号 (非 EV1527 或不完整)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L243:C21",
+      "en": "Tip: Tap [REPLAY RX] to resend exact raw pulses via RF433T.",
+      "zh": "提示: 点击[回放接收]可通过 RF433T 重发原始脉冲.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L248:C17",
+      "en": "1) Point any 433MHz remote at RF433R (GPIO54 White)",
+      "zh": "1) 将任意 433MHz 遥控器对准 RF433R (GPIO54 白色)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L250:C17",
+      "en": "2) Or tap [TX EV1527] with Grove Hub for TX->RX loopback!",
+      "zh": "2) 或点击[发射 EV1527]配合 Grove Hub 做 TX->RX 环回!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L269:C13",
+      "en": "Tab5 70-Key Keyboard",
+      "zh": "Tab5 70键键盘",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L274:C13",
+      "en": "Bus: Ext.Port1 (GPIO0/1, INT 50, 0x6D)",
+      "zh": "总线: Ext.Port1 (GPIO0/1, INT 50, 0x6D)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L297:C13",
+      "en": "Last Event:",
+      "zh": "最近事件:",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L305:C13",
+      "en": "Shortcuts (when KB online):",
+      "zh": "快捷操作 (键盘在线时):",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L307:C13",
+      "en": "  Type anything -> Echo above",
+      "zh": "  输入任意内容 -> 上方回显",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L309:C13",
+      "en": "  Backspace / Enter -> Edit/Clear",
+      "zh": "  Backspace / Enter -> 编辑/清除",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L336:C44",
+      "en": "Sent EV1527 test code 0x%06lX on GPIO%d.",
+      "zh": "Sent EV1527 test code 0x%06lX on GPIO%d.",
+      "flags": [
+        "FALLBACK_EN: 占位符不一致: 原文 ['%06lX', '%d'] 译文 ['%d', '%06lX']"
+      ],
+      "rounds": 3
+    },
+    {
+      "id": "src/main.cpp:L341:C27",
+      "en": "RF433T transmit failed!",
+      "zh": "RF433T 发射失败!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L350:C31",
+      "en": "Replayed last captured raw RF433 frame (x3)!",
+      "zh": "已回放上次捕获的原始 RF433 帧 (x3)!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L353:C31",
+      "en": "Raw replay failed!",
+      "zh": "原始回放失败!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L356:C27",
+      "en": "No captured RF frame yet. Receive a signal first.",
+      "zh": "尚未捕获 RF 帧. 请先接收信号.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L364:C23",
+      "en": "Cleared RX oscilloscope buffer.",
+      "zh": "已清除 RX 示波器缓冲区.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L370:C27",
+      "en": "Keyboard offline — tap RESCAN KB first.",
+      "zh": "键盘离线 — 请先点击重新扫描键盘.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L375:C48",
+      "en": "RED",
+      "zh": "红",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L375:C55",
+      "en": "GREEN",
+      "zh": "绿",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L375:C64",
+      "en": "BLUE",
+      "zh": "蓝",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L375:C72",
+      "en": "MAGENTA",
+      "zh": "品红",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L375:C83",
+      "en": "OFF",
+      "zh": "关",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L379:C34",
+      "en": "Keyboard RGB LEDs -> ",
+      "zh": "键盘 RGB LED -> ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L389:C23",
+      "en": "Speaker beep test OK (1046Hz -> 1568Hz).",
+      "zh": "扬声器蜂鸣测试 OK (1046Hz -> 1568Hz).",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L455:C19",
+      "en": "WARN: RF433 RMT init failed! Check GPIO53/54.",
+      "zh": "警告: RF433 RMT 初始化失败! 请检查 GPIO53/54.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L482:C23",
+      "en": "Captured & decoded 433MHz frame!",
+      "zh": "已捕获并解码 433MHz 帧!",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "src/main.cpp:L485:C23",
+      "en": "Captured raw 433MHz pulse train.",
+      "zh": "已捕获原始 433MHz 脉冲序列.",
+      "flags": [],
+      "rounds": 1
+    }
+  ]
+}

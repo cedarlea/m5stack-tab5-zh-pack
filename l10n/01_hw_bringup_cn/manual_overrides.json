@@ -1,0 +1,8 @@
+{
+  "_comment": "人工复核修订：优先于 Qwen4 译文生效。L336 模型调换了 printf 占位符顺序被质检拦截，此处保持原参数顺序；L114/L370 统一引用按钮实际文字。",
+  "overrides": [
+    {"id": "src/main.cpp:L336:C44", "subs": [["Sent EV1527 test code 0x%06lX on GPIO%d.", "已发射 EV1527 测试码 0x%06lX (GPIO%d)."]]},
+    {"id": "src/main.cpp:L114:C19", "subs": [["Tab5 Keyboard not detected at 0x6D (snap onto Ext.Port1 & tap RESCAN).", "未在 0x6D 检测到 Tab5 键盘 (请扣紧 Ext.Port1 后点击[重扫键盘])."]]},
+    {"id": "src/main.cpp:L370:C27", "subs": [["Keyboard offline — tap RESCAN KB first.", "键盘离线, 请先点击[重扫键盘]."]]}
+  ]
+}

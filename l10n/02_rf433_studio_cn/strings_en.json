@@ -1,0 +1,2197 @@
+{
+  "entries": [
+    {
+      "id": "src/main.cpp:L61:C18",
+      "file": "src/main.cpp",
+      "line": 61,
+      "col": 18,
+      "en": "Ready: capture a 433MHz signal, type a name on Keyboard, press Enter or SAVE.",
+      "ctx": "String g_toast = \"Ready: capture a 433MHz signal, type a name on Keyboard, press Enter or SAVE.\";"
+    },
+    {
+      "id": "src/main.cpp:L102:C44",
+      "file": "src/main.cpp",
+      "line": 102,
+      "col": 44,
+      "en": "SAVE TO SD",
+      "ctx": "{14,   SCREEN_H - BOT_H + 10, 200, 56, \"SAVE TO SD\", 0x05E0},"
+    },
+    {
+      "id": "src/main.cpp:L103:C44",
+      "file": "src/main.cpp",
+      "line": 103,
+      "col": 44,
+      "en": "REPLAY RAW",
+      "ctx": "{226,  SCREEN_H - BOT_H + 10, 196, 56, \"REPLAY RAW\", 0x03EF},"
+    },
+    {
+      "id": "src/main.cpp:L104:C44",
+      "file": "src/main.cpp",
+      "line": 104,
+      "col": 44,
+      "en": "TX TEST",
+      "ctx": "{434,  SCREEN_H - BOT_H + 10, 196, 56, \"TX TEST\",    0xFD20},"
+    },
+    {
+      "id": "src/main.cpp:L105:C44",
+      "file": "src/main.cpp",
+      "line": 105,
+      "col": 44,
+      "en": "DEL SELECT",
+      "ctx": "{642,  SCREEN_H - BOT_H + 10, 196, 56, \"DEL SELECT\", 0xF800},"
+    },
+    {
+      "id": "src/main.cpp:L107:C44",
+      "file": "src/main.cpp",
+      "line": 107,
+      "col": 44,
+      "en": "NEXT PG >",
+      "ctx": "{1062, SCREEN_H - BOT_H + 10, 204, 56, \"NEXT PG >\",  0x4A69},"
+    },
+    {
+      "id": "src/main.cpp:L211:C19",
+      "file": "src/main.cpp",
+      "line": 211,
+      "col": 19,
+      "en": "No captured 433MHz signal to save yet.",
+      "ctx": "g_toast = \"No captured 433MHz signal to save yet.\";"
+    },
+    {
+      "id": "src/main.cpp:L216:C19",
+      "file": "src/main.cpp",
+      "line": 216,
+      "col": 19,
+      "en": "Library full (max 32). Delete an item first.",
+      "ctx": "g_toast = \"Library full (max 32). Delete an item first.\";"
+    },
+    {
+      "id": "src/main.cpp:L268:C31",
+      "file": "src/main.cpp",
+      "line": 268,
+      "col": 31,
+      "en": "Saved '",
+      "ctx": "g_toast = saved ? (String(\"Saved '\") + s.name + \"' to /rf433_signals.json\")"
+    },
+    {
+      "id": "src/main.cpp:L268:C53",
+      "file": "src/main.cpp",
+      "line": 268,
+      "col": 53,
+      "en": "' to /rf433_signals.json",
+      "ctx": "g_toast = saved ? (String(\"Saved '\") + s.name + \"' to /rf433_signals.json\")"
+    },
+    {
+      "id": "src/main.cpp:L269:C31",
+      "file": "src/main.cpp",
+      "line": 269,
+      "col": 31,
+      "en": "Stored '",
+      "ctx": ": (String(\"Stored '\") + s.name + \"' in RAM (SD offline)\");"
+    },
+    {
+      "id": "src/main.cpp:L269:C54",
+      "file": "src/main.cpp",
+      "line": 269,
+      "col": 54,
+      "en": "' in RAM (SD offline)",
+      "ctx": ": (String(\"Stored '\") + s.name + \"' in RAM (SD offline)\");"
+    },
+    {
+      "id": "src/main.cpp:L326:C26",
+      "file": "src/main.cpp",
+      "line": 326,
+      "col": 26,
+      "en": "Webhook failed (HTTP ",
+      "ctx": "g_toast = String(\"Webhook failed (HTTP \") + httpCode + \")\";"
+    },
+    {
+      "id": "src/main.cpp:L410:C38",
+      "file": "src/main.cpp",
+      "line": 410,
+      "col": 38,
+      "en": "API TX '",
+      "ctx": "g_toast = String(\"API TX '\") + s.name + (ok ? \"' OK\" : \"' FAIL\");"
+    },
+    {
+      "id": "src/main.cpp:L410:C67",
+      "file": "src/main.cpp",
+      "line": 410,
+      "col": 67,
+      "en": "' OK",
+      "ctx": "g_toast = String(\"API TX '\") + s.name + (ok ? \"' OK\" : \"' FAIL\");"
+    },
+    {
+      "id": "src/main.cpp:L410:C76",
+      "file": "src/main.cpp",
+      "line": 410,
+      "col": 76,
+      "en": "' FAIL",
+      "ctx": "g_toast = String(\"API TX '\") + s.name + (ok ? \"' OK\" : \"' FAIL\");"
+    },
+    {
+      "id": "src/main.cpp:L429:C40",
+      "file": "src/main.cpp",
+      "line": 429,
+      "col": 40,
+      "en": "API TX EV1527 0x%06lX %s",
+      "ctx": "snprintf(msg, sizeof(msg), \"API TX EV1527 0x%06lX %s\", (unsigned long)code, ok ? \"OK\" : \"FAIL\");"
+    },
+    {
+      "id": "src/main.cpp:L429:C101",
+      "file": "src/main.cpp",
+      "line": 429,
+      "col": 101,
+      "en": "FAIL",
+      "ctx": "snprintf(msg, sizeof(msg), \"API TX EV1527 0x%06lX %s\", (unsigned long)code, ok ? \"OK\" : \"FAIL\");"
+    },
+    {
+      "id": "src/main.cpp:L452:C13",
+      "file": "src/main.cpp",
+      "line": 452,
+      "col": 13,
+      "en": "Tab5 433MHz RF Studio & Wi-Fi Gateway",
+      "ctx": "d.print(\"Tab5 433MHz RF Studio & Wi-Fi Gateway\");"
+    },
+    {
+      "id": "src/main.cpp:L458:C18",
+      "file": "src/main.cpp",
+      "line": 458,
+      "col": 18,
+      "en": "IP: %s  ",
+      "ctx": "d.printf(\"IP: %s  \", WiFi.localIP().toString().c_str());"
+    },
+    {
+      "id": "src/main.cpp:L460:C17",
+      "file": "src/main.cpp",
+      "line": 460,
+      "col": 17,
+      "en": "WiFi: OFFLINE  ",
+      "ctx": "d.print(\"WiFi: OFFLINE  \");"
+    },
+    {
+      "id": "src/main.cpp:L462:C14",
+      "file": "src/main.cpp",
+      "line": 462,
+      "col": 14,
+      "en": "SD:%s  KB:%s  BAT:%ld%%",
+      "ctx": "d.printf(\"SD:%s  KB:%s  BAT:%ld%%\","
+    },
+    {
+      "id": "src/main.cpp:L475:C14",
+      "file": "src/main.cpp",
+      "line": 475,
+      "col": 14,
+      "en": "LIVE OSCILLOSCOPE (RX:G%d TX:G%d)  RX:%lu TX:%lu",
+      "ctx": "d.printf(\"LIVE OSCILLOSCOPE (RX:G%d TX:G%d)  RX:%lu TX:%lu\","
+    },
+    {
+      "id": "src/main.cpp:L518:C17",
+      "file": "src/main.cpp",
+      "line": 518,
+      "col": 17,
+      "en": "Press any 433MHz remote button...",
+      "ctx": "d.print(\"Press any 433MHz remote button...\");"
+    },
+    {
+      "id": "src/main.cpp:L528:C22",
+      "file": "src/main.cpp",
+      "line": 528,
+      "col": 22,
+      "en": "EV1527/PT2262  CODE: 0x%06lX",
+      "ctx": "d.printf(\"EV1527/PT2262  CODE: 0x%06lX\", (unsigned long)g_lastRx.decoded.code);"
+    },
+    {
+      "id": "src/main.cpp:L531:C22",
+      "file": "src/main.cpp",
+      "line": 531,
+      "col": 22,
+      "en": "Pulse T: ~%lu us  |  RMT Symbols: %u",
+      "ctx": "d.printf(\"Pulse T: ~%lu us  |  RMT Symbols: %u\","
+    },
+    {
+      "id": "src/main.cpp:L536:C22",
+      "file": "src/main.cpp",
+      "line": 536,
+      "col": 22,
+      "en": "RAW CAPTURE (%u RMT symbols)",
+      "ctx": "d.printf(\"RAW CAPTURE (%u RMT symbols)\", (unsigned)g_lastRx.symbol_count);"
+    },
+    {
+      "id": "src/main.cpp:L539:C21",
+      "file": "src/main.cpp",
+      "line": 539,
+      "col": 21,
+      "en": "Ready to save as RAW or tap REPLAY RAW.",
+      "ctx": "d.print(\"Ready to save as RAW or tap REPLAY RAW.\");"
+    },
+    {
+      "id": "src/main.cpp:L544:C17",
+      "file": "src/main.cpp",
+      "line": 544,
+      "col": 17,
+      "en": "Capture 433MHz -> Name with Keyboard -> Save to SD",
+      "ctx": "d.print(\"Capture 433MHz -> Name with Keyboard -> Save to SD\");"
+    },
+    {
+      "id": "src/main.cpp:L552:C13",
+      "file": "src/main.cpp",
+      "line": 552,
+      "col": 13,
+      "en": "Signal Name (type on 70-key KB, Enter = Save):",
+      "ctx": "d.print(\"Signal Name (type on 70-key KB, Enter = Save):\");"
+    },
+    {
+      "id": "src/main.cpp:L581:C14",
+      "file": "src/main.cpp",
+      "line": 581,
+      "col": 14,
+      "en": "SAVED LIBRARY (%u/%u)  Page %d/%d  [Tap to TX]",
+      "ctx": "d.printf(\"SAVED LIBRARY (%u/%u)  Page %d/%d  [Tap to TX]\","
+    },
+    {
+      "id": "src/main.cpp:L588:C17",
+      "file": "src/main.cpp",
+      "line": 588,
+      "col": 17,
+      "en": "No signals yet. Capture one or load /rf433_signals.json",
+      "ctx": "d.print(\"No signals yet. Capture one or load /rf433_signals.json\");"
+    },
+    {
+      "id": "src/main.cpp:L624:C22",
+      "file": "src/main.cpp",
+      "line": 624,
+      "col": 22,
+      "en": "RAW  %u symbols",
+      "ctx": "d.printf(\"RAW  %u symbols\", (unsigned)s.raw_vals.size());"
+    },
+    {
+      "id": "src/main.cpp:L632:C22",
+      "file": "src/main.cpp",
+      "line": 632,
+      "col": 22,
+      "en": "HOOK: %s",
+      "ctx": "d.printf(\"HOOK: %s\", fitText(d, s.webhook_event, colW - 90).c_str());"
+    },
+    {
+      "id": "src/main.cpp:L637:C21",
+      "file": "src/main.cpp",
+      "line": 637,
+      "col": 21,
+      "en": "Tap card -> Transmit RF433T",
+      "ctx": "d.print(\"Tap card -> Transmit RF433T\");"
+    },
+    {
+      "id": "src/main.cpp:L678:C40",
+      "file": "src/main.cpp",
+      "line": 678,
+      "col": 40,
+      "en": "Replayed captured RAW frame (x3).",
+      "ctx": "g_toast = ok ? \"Replayed captured RAW frame (x3).\" : \"RAW replay failed.\";"
+    },
+    {
+      "id": "src/main.cpp:L678:C78",
+      "file": "src/main.cpp",
+      "line": 678,
+      "col": 78,
+      "en": "RAW replay failed.",
+      "ctx": "g_toast = ok ? \"Replayed captured RAW frame (x3).\" : \"RAW replay failed.\";"
+    },
+    {
+      "id": "src/main.cpp:L680:C35",
+      "file": "src/main.cpp",
+      "line": 680,
+      "col": 35,
+      "en": "No captured signal to replay.",
+      "ctx": "g_toast = \"No captured signal to replay.\";"
+    },
+    {
+      "id": "src/main.cpp:L688:C35",
+      "file": "src/main.cpp",
+      "line": 688,
+      "col": 35,
+      "en": "Sent test EV1527 0xA55A01 on GPIO53.",
+      "ctx": "g_toast = \"Sent test EV1527 0xA55A01 on GPIO53.\";"
+    },
+    {
+      "id": "src/main.cpp:L698:C35",
+      "file": "src/main.cpp",
+      "line": 698,
+      "col": 35,
+      "en": "Deleted '",
+      "ctx": "g_toast = \"Deleted '\" + removed + \"'.\";"
+    },
+    {
+      "id": "src/main.cpp:L702:C35",
+      "file": "src/main.cpp",
+      "line": 702,
+      "col": 35,
+      "en": "Tap a saved card first to select it.",
+      "ctx": "g_toast = \"Tap a saved card first to select it.\";"
+    },
+    {
+      "id": "src/main.cpp:L732:C30",
+      "file": "src/main.cpp",
+      "line": 732,
+      "col": 30,
+      "en": "TX '",
+      "ctx": "g_toast = String(\"TX '\") + g_signals[idx].name + (ok ? \"' OK!\" : \"' FAILED!\");"
+    },
+    {
+      "id": "src/main.cpp:L732:C68",
+      "file": "src/main.cpp",
+      "line": 732,
+      "col": 68,
+      "en": "' OK!",
+      "ctx": "g_toast = String(\"TX '\") + g_signals[idx].name + (ok ? \"' OK!\" : \"' FAILED!\");"
+    },
+    {
+      "id": "src/main.cpp:L732:C78",
+      "file": "src/main.cpp",
+      "line": 732,
+      "col": 78,
+      "en": "' FAILED!",
+      "ctx": "g_toast = String(\"TX '\") + g_signals[idx].name + (ok ? \"' OK!\" : \"' FAILED!\");"
+    },
+    {
+      "id": "src/main.cpp:L803:C19",
+      "file": "src/main.cpp",
+      "line": 803,
+      "col": 19,
+      "en": "Scanning Wi-Fi (",
+      "ctx": "g_toast = \"Scanning Wi-Fi (\" + String((unsigned)g_cfg.wifi_list.size()) + \" profiles)...\";"
+    },
+    {
+      "id": "src/main.cpp:L803:C83",
+      "file": "src/main.cpp",
+      "line": 803,
+      "col": 83,
+      "en": " profiles)...",
+      "ctx": "g_toast = \"Scanning Wi-Fi (\" + String((unsigned)g_cfg.wifi_list.size()) + \" profiles)...\";"
+    },
+    {
+      "id": "src/main.cpp:L808:C23",
+      "file": "src/main.cpp",
+      "line": 808,
+      "col": 23,
+      "en": "Wi-Fi [",
+      "ctx": "g_toast = \"Wi-Fi [\" + g_cfg.wifi_ssid + \"] http://\" + WiFi.localIP().toString() + \"/\";"
+    },
+    {
+      "id": "src/main.cpp:L810:C23",
+      "file": "src/main.cpp",
+      "line": 810,
+      "col": 23,
+      "en": "Wi-Fi offline (local 433 + SD library still fully usable).",
+      "ctx": "g_toast = \"Wi-Fi offline (local 433 + SD library still fully usable).\";"
+    },
+    {
+      "id": "src/main.cpp:L829:C23",
+      "file": "src/main.cpp",
+      "line": 829,
+      "col": 23,
+      "en": "Captured EV1527 signal! Type name & press Enter to save.",
+      "ctx": "g_toast = \"Captured EV1527 signal! Type name & press Enter to save.\";"
+    },
+    {
+      "id": "src/main.cpp:L832:C23",
+      "file": "src/main.cpp",
+      "line": 832,
+      "col": 23,
+      "en": "Captured RAW 433MHz pulse train.",
+      "ctx": "g_toast = \"Captured RAW 433MHz pulse train.\";"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "src/main.cpp:L10:C10",
+      "file": "src/main.cpp",
+      "line": 10,
+      "col": 10,
+      "en": "m5_tab5_keyboard.h",
+      "ctx": "#include \"m5_tab5_keyboard.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L11:C10",
+      "file": "src/main.cpp",
+      "line": 11,
+      "col": 10,
+      "en": "rf433_rmt.h",
+      "ctx": "#include \"rf433_rmt.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L12:C10",
+      "file": "src/main.cpp",
+      "line": 12,
+      "col": 10,
+      "en": "tab5_common.h",
+      "ctx": "#include \"tab5_common.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L25:C45",
+      "file": "src/main.cpp",
+      "line": 25,
+      "col": 45,
+      "en": "/rf433_signals.json",
+      "ctx": "static constexpr const char* SIGNALS_PATH = \"/rf433_signals.json\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L60:C22",
+      "file": "src/main.cpp",
+      "line": 60,
+      "col": 22,
+      "en": "",
+      "ctx": "String g_nameInput = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L86:C51",
+      "file": "src/main.cpp",
+      "line": 86,
+      "col": 51,
+      "en": "...",
+      "ctx": "while (out.length() > 0 && d.textWidth((out + \"...\").c_str()) > maxW) {",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L91:C18",
+      "file": "src/main.cpp",
+      "line": 91,
+      "col": 18,
+      "en": "...",
+      "ctx": "return out + \"...\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L106:C44",
+      "file": "src/main.cpp",
+      "line": 106,
+      "col": 44,
+      "en": "< PREV PG",
+      "ctx": "{850,  SCREEN_H - BOT_H + 10, 200, 56, \"< PREV PG\",  0x4A69},",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L133:C21",
+      "file": "src/main.cpp",
+      "line": 133,
+      "col": 21,
+      "en": "signals",
+      "ctx": "if (err || !doc[\"signals\"].is<JsonArray>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L137:C31",
+      "file": "src/main.cpp",
+      "line": 137,
+      "col": 31,
+      "en": "signals",
+      "ctx": "for (JsonObject obj : doc[\"signals\"].as<JsonArray>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L140:C22",
+      "file": "src/main.cpp",
+      "line": 140,
+      "col": 22,
+      "en": "name",
+      "ctx": "s.name = obj[\"name\"] | \"unnamed\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L140:C32",
+      "file": "src/main.cpp",
+      "line": 140,
+      "col": 32,
+      "en": "unnamed",
+      "ctx": "s.name = obj[\"name\"] | \"unnamed\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L141:C26",
+      "file": "src/main.cpp",
+      "line": 141,
+      "col": 26,
+      "en": "protocol",
+      "ctx": "s.protocol = obj[\"protocol\"] | \"EV1527\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L141:C40",
+      "file": "src/main.cpp",
+      "line": 141,
+      "col": 40,
+      "en": "EV1527",
+      "ctx": "s.protocol = obj[\"protocol\"] | \"EV1527\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L142:C17",
+      "file": "src/main.cpp",
+      "line": 142,
+      "col": 17,
+      "en": "code",
+      "ctx": "if (obj[\"code\"].is<const char*>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L143:C34",
+      "file": "src/main.cpp",
+      "line": 143,
+      "col": 34,
+      "en": "code",
+      "ctx": "s.code = strtoul(obj[\"code\"].as<const char*>(), nullptr, 0);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L145:C26",
+      "file": "src/main.cpp",
+      "line": 145,
+      "col": 26,
+      "en": "code",
+      "ctx": "s.code = obj[\"code\"] | 0u;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L147:C26",
+      "file": "src/main.cpp",
+      "line": 147,
+      "col": 26,
+      "en": "pulse_us",
+      "ctx": "s.pulse_us = obj[\"pulse_us\"] | 350;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L148:C25",
+      "file": "src/main.cpp",
+      "line": 148,
+      "col": 25,
+      "en": "repeats",
+      "ctx": "s.repeats = obj[\"repeats\"] | 4;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L149:C31",
+      "file": "src/main.cpp",
+      "line": 149,
+      "col": 31,
+      "en": "webhook_event",
+      "ctx": "s.webhook_event = obj[\"webhook_event\"] | \"\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L149:C50",
+      "file": "src/main.cpp",
+      "line": 149,
+      "col": 50,
+      "en": "",
+      "ctx": "s.webhook_event = obj[\"webhook_event\"] | \"\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L150:C17",
+      "file": "src/main.cpp",
+      "line": 150,
+      "col": 17,
+      "en": "raw",
+      "ctx": "if (obj[\"raw\"].is<JsonArray>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L151:C35",
+      "file": "src/main.cpp",
+      "line": 151,
+      "col": 35,
+      "en": "raw",
+      "ctx": "for (uint32_t v : obj[\"raw\"].as<JsonArray>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L163:C25",
+      "file": "src/main.cpp",
+      "line": 163,
+      "col": 25,
+      "en": "signals",
+      "ctx": "JsonArray arr = doc[\"signals\"].to<JsonArray>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L166:C13",
+      "file": "src/main.cpp",
+      "line": 166,
+      "col": 13,
+      "en": "name",
+      "ctx": "obj[\"name\"] = s.name;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L167:C13",
+      "file": "src/main.cpp",
+      "line": 167,
+      "col": 13,
+      "en": "protocol",
+      "ctx": "obj[\"protocol\"] = s.protocol;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L169:C42",
+      "file": "src/main.cpp",
+      "line": 169,
+      "col": 42,
+      "en": "0x%06lX",
+      "ctx": "snprintf(hexBuf, sizeof(hexBuf), \"0x%06lX\", (unsigned long)s.code);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L170:C13",
+      "file": "src/main.cpp",
+      "line": 170,
+      "col": 13,
+      "en": "code",
+      "ctx": "obj[\"code\"] = hexBuf;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L171:C13",
+      "file": "src/main.cpp",
+      "line": 171,
+      "col": 13,
+      "en": "pulse_us",
+      "ctx": "obj[\"pulse_us\"] = s.pulse_us;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L172:C13",
+      "file": "src/main.cpp",
+      "line": 172,
+      "col": 13,
+      "en": "repeats",
+      "ctx": "obj[\"repeats\"] = s.repeats;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L174:C17",
+      "file": "src/main.cpp",
+      "line": 174,
+      "col": 17,
+      "en": "webhook_event",
+      "ctx": "obj[\"webhook_event\"] = s.webhook_event;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L176:C27",
+      "file": "src/main.cpp",
+      "line": 176,
+      "col": 27,
+      "en": "RAW",
+      "ctx": "if (s.protocol == \"RAW\" && !s.raw_vals.empty()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L177:C36",
+      "file": "src/main.cpp",
+      "line": 177,
+      "col": 36,
+      "en": "raw",
+      "ctx": "JsonArray rawArr = obj[\"raw\"].to<JsonArray>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L193:C23",
+      "file": "src/main.cpp",
+      "line": 193,
+      "col": 23,
+      "en": "EV1527",
+      "ctx": "if (s.protocol == \"EV1527\" || s.raw_vals.empty()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L227:C50",
+      "file": "src/main.cpp",
+      "line": 227,
+      "col": 50,
+      "en": "RF_%06lX",
+      "ctx": "snprintf(autoName, sizeof(autoName), \"RF_%06lX\", (unsigned long)g_lastRx.decoded.code);",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L229:C50",
+      "file": "src/main.cpp",
+      "line": 229,
+      "col": 50,
+      "en": "RAW_%lu",
+      "ctx": "snprintf(autoName, sizeof(autoName), \"RAW_%lu\", (unsigned long)(g_signals.size() + 1));",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L235:C22",
+      "file": "src/main.cpp",
+      "line": 235,
+      "col": 22,
+      "en": "EV1527",
+      "ctx": "s.protocol = \"EV1527\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L240:C22",
+      "file": "src/main.cpp",
+      "line": 240,
+      "col": 22,
+      "en": "RAW",
+      "ctx": "s.protocol = \"RAW\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L266:C19",
+      "file": "src/main.cpp",
+      "line": 266,
+      "col": 19,
+      "en": "",
+      "ctx": "g_nameInput = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L283:C26",
+      "file": "src/main.cpp",
+      "line": 283,
+      "col": 26,
+      "en": "",
+      "ctx": "String matchedName = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L284:C27",
+      "file": "src/main.cpp",
+      "line": 284,
+      "col": 27,
+      "en": "",
+      "ctx": "String matchedEvent = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L286:C27",
+      "file": "src/main.cpp",
+      "line": 286,
+      "col": 27,
+      "en": "EV1527",
+      "ctx": "if (s.protocol == \"EV1527\" && s.code == cap.decoded.code) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L301:C37",
+      "file": "src/main.cpp",
+      "line": 301,
+      "col": 37,
+      "en": "/api/rf_event",
+      "ctx": "String url = g_cfg.bridge_url + \"/api/rf_event\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L304:C20",
+      "file": "src/main.cpp",
+      "line": 304,
+      "col": 20,
+      "en": "Content-Type",
+      "ctx": "http.addHeader(\"Content-Type\", \"application/json\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L304:C36",
+      "file": "src/main.cpp",
+      "line": 304,
+      "col": 36,
+      "en": "application/json",
+      "ctx": "http.addHeader(\"Content-Type\", \"application/json\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L306:C24",
+      "file": "src/main.cpp",
+      "line": 306,
+      "col": 24,
+      "en": "X-Api-Key",
+      "ctx": "http.addHeader(\"X-Api-Key\", g_cfg.api_key);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L310:C13",
+      "file": "src/main.cpp",
+      "line": 310,
+      "col": 13,
+      "en": "device",
+      "ctx": "payload[\"device\"] = g_cfg.device_name;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L311:C13",
+      "file": "src/main.cpp",
+      "line": 311,
+      "col": 13,
+      "en": "signal",
+      "ctx": "payload[\"signal\"] = matchedName.isEmpty() ? \"unknown\" : matchedName;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L311:C49",
+      "file": "src/main.cpp",
+      "line": 311,
+      "col": 49,
+      "en": "unknown",
+      "ctx": "payload[\"signal\"] = matchedName.isEmpty() ? \"unknown\" : matchedName;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L312:C13",
+      "file": "src/main.cpp",
+      "line": 312,
+      "col": 13,
+      "en": "event",
+      "ctx": "payload[\"event\"] = matchedEvent.isEmpty() ? \"rf_raw_code\" : matchedEvent;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L312:C49",
+      "file": "src/main.cpp",
+      "line": 312,
+      "col": 49,
+      "en": "rf_raw_code",
+      "ctx": "payload[\"event\"] = matchedEvent.isEmpty() ? \"rf_raw_code\" : matchedEvent;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L314:C38",
+      "file": "src/main.cpp",
+      "line": 314,
+      "col": 38,
+      "en": "0x%06lX",
+      "ctx": "snprintf(hexBuf, sizeof(hexBuf), \"0x%06lX\", (unsigned long)cap.decoded.code);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L315:C13",
+      "file": "src/main.cpp",
+      "line": 315,
+      "col": 13,
+      "en": "code",
+      "ctx": "payload[\"code\"] = hexBuf;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L316:C13",
+      "file": "src/main.cpp",
+      "line": 316,
+      "col": 13,
+      "en": "pulse_us",
+      "ctx": "payload[\"pulse_us\"] = cap.decoded.pulse_us;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L324:C26",
+      "file": "src/main.cpp",
+      "line": 324,
+      "col": 26,
+      "en": "Webhook -> ",
+      "ctx": "g_toast = String(\"Webhook -> \") + (matchedEvent.isEmpty() ? String(hexBuf) : matchedEvent) + \" (HTTP \" + httpCode + \")\";",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L324:C102",
+      "file": "src/main.cpp",
+      "line": 324,
+      "col": 102,
+      "en": " (HTTP ",
+      "ctx": "g_toast = String(\"Webhook -> \") + (matchedEvent.isEmpty() ? String(hexBuf) : matchedEvent) + \" (HTTP \" + httpCode + \")\";",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L324:C125",
+      "file": "src/main.cpp",
+      "line": 324,
+      "col": 125,
+      "en": ")",
+      "ctx": "g_toast = String(\"Webhook -> \") + (matchedEvent.isEmpty() ? String(hexBuf) : matchedEvent) + \" (HTTP \" + httpCode + \")\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L326:C64",
+      "file": "src/main.cpp",
+      "line": 326,
+      "col": 64,
+      "en": ")",
+      "ctx": "g_toast = String(\"Webhook failed (HTTP \") + httpCode + \")\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L332:C28",
+      "file": "src/main.cpp",
+      "line": 332,
+      "col": 28,
+      "en": "X-Api-Key",
+      "ctx": "if (g_server.hasHeader(\"X-Api-Key\") && g_server.header(\"X-Api-Key\") == g_cfg.api_key) return true;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L332:C60",
+      "file": "src/main.cpp",
+      "line": 332,
+      "col": 60,
+      "en": "X-Api-Key",
+      "ctx": "if (g_server.hasHeader(\"X-Api-Key\") && g_server.header(\"X-Api-Key\") == g_cfg.api_key) return true;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L333:C25",
+      "file": "src/main.cpp",
+      "line": 333,
+      "col": 25,
+      "en": "key",
+      "ctx": "if (g_server.hasArg(\"key\") && g_server.arg(\"key\") == g_cfg.api_key) return true;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L333:C48",
+      "file": "src/main.cpp",
+      "line": 333,
+      "col": 48,
+      "en": "key",
+      "ctx": "if (g_server.hasArg(\"key\") && g_server.arg(\"key\") == g_cfg.api_key) return true;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L334:C24",
+      "file": "src/main.cpp",
+      "line": 334,
+      "col": 24,
+      "en": "application/json",
+      "ctx": "g_server.send(401, \"application/json\", \"{\\\"ok\\\":false,\\\"error\\\":\\\"unauthorized\\\"}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L334:C44",
+      "file": "src/main.cpp",
+      "line": 334,
+      "col": 44,
+      "en": "{\\\"ok\\\":false,\\\"error\\\":\\\"unauthorized\\\"}",
+      "ctx": "g_server.send(401, \"application/json\", \"{\\\"ok\\\":false,\\\"error\\\":\\\"unauthorized\\\"}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L339:C33",
+      "file": "src/main.cpp",
+      "line": 339,
+      "col": 33,
+      "en": "X-Api-Key",
+      "ctx": "const char* headerKeys[] = {\"X-Api-Key\"};",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L342:C17",
+      "file": "src/main.cpp",
+      "line": 342,
+      "col": 17,
+      "en": "/",
+      "ctx": "g_server.on(\"/\", HTTP_GET, []() {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L344:C13",
+      "file": "src/main.cpp",
+      "line": 344,
+      "col": 13,
+      "en": "<!doctype html><html><head><meta charset='utf-8'>",
+      "ctx": "\"<!doctype html><html><head><meta charset='utf-8'>\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L345:C13",
+      "file": "src/main.cpp",
+      "line": 345,
+      "col": 13,
+      "en": "<meta name='viewport' content='width=device-width,initial-scale=1'>",
+      "ctx": "\"<meta name='viewport' content='width=device-width,initial-scale=1'>\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L346:C13",
+      "file": "src/main.cpp",
+      "line": 346,
+      "col": 13,
+      "en": "<title>Tab5 RF433 Gateway</title>",
+      "ctx": "\"<title>Tab5 RF433 Gateway</title>\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L347:C13",
+      "file": "src/main.cpp",
+      "line": 347,
+      "col": 13,
+      "en": "<style>body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:20px;}",
+      "ctx": "\"<style>body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:20px;}\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L348:C13",
+      "file": "src/main.cpp",
+      "line": 348,
+      "col": 13,
+      "en": ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px;}",
+      "ctx": "\".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-top:16px;}\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L349:C13",
+      "file": "src/main.cpp",
+      "line": 349,
+      "col": 13,
+      "en": "button{background:#0284c7;color:#fff;border:0;border-radius:10px;padding:14px;font-size:15px;cursor:pointer;}",
+      "ctx": "\"button{background:#0284c7;color:#fff;border:0;border-radius:10px;padding:14px;font-size:15px;cursor:pointer;}\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L350:C13",
+      "file": "src/main.cpp",
+      "line": 350,
+      "col": 13,
+      "en": "button:hover{background:#0369a1;} .meta{font-size:12px;color:#94a3b8;margin-top:4px;}</style></head><body>",
+      "ctx": "\"button:hover{background:#0369a1;} .meta{font-size:12px;color:#94a3b8;margin-top:4px;}</style></head><body>\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L351:C13",
+      "file": "src/main.cpp",
+      "line": 351,
+      "col": 13,
+      "en": "<h2>M5Stack Tab5 — 433MHz Gateway</h2><div id='st'>Loading...</div><div class='grid' id='g'></div>",
+      "ctx": "\"<h2>M5Stack Tab5 — 433MHz Gateway</h2><div id='st'>Loading...</div><div class='grid' id='g'></div>\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L352:C13",
+      "file": "src/main.cpp",
+      "line": 352,
+      "col": 13,
+      "en": "<script>",
+      "ctx": "\"<script>\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L353:C13",
+      "file": "src/main.cpp",
+      "line": 353,
+      "col": 13,
+      "en": "async function load(){const r=await fetch('/api/signals');const d=await r.json();",
+      "ctx": "\"async function load(){const r=await fetch('/api/signals');const d=await r.json();\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L354:C13",
+      "file": "src/main.cpp",
+      "line": 354,
+      "col": 13,
+      "en": "document.getElementById('st').textContent='Signals: '+d.signals.length+' | BAT: '+d.battery_pct+'% | IP: '+d.ip;",
+      "ctx": "\"document.getElementById('st').textContent='Signals: '+d.signals.length+' | BAT: '+d.battery_pct+'% | IP: '+d.ip;\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L355:C13",
+      "file": "src/main.cpp",
+      "line": 355,
+      "col": 13,
+      "en": "const g=document.getElementById('g');g.innerHTML='';",
+      "ctx": "\"const g=document.getElementById('g');g.innerHTML='';\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L356:C13",
+      "file": "src/main.cpp",
+      "line": 356,
+      "col": 13,
+      "en": "d.signals.forEach(s=>{const b=document.createElement('button');",
+      "ctx": "\"d.signals.forEach(s=>{const b=document.createElement('button');\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L357:C13",
+      "file": "src/main.cpp",
+      "line": 357,
+      "col": 13,
+      "en": "b.innerHTML='<div><b>'+s.name+'</b></div><div class=\\\"meta\\\">'+s.protocol+' '+s.code+'</div>';",
+      "ctx": "\"b.innerHTML='<div><b>'+s.name+'</b></div><div class=\\\"meta\\\">'+s.protocol+' '+s.code+'</div>';\"",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L358:C13",
+      "file": "src/main.cpp",
+      "line": 358,
+      "col": 13,
+      "en": "b.onclick=async()=>{await fetch('/api/tx?name='+encodeURIComponent(s.name),{method:'POST'});};",
+      "ctx": "\"b.onclick=async()=>{await fetch('/api/tx?name='+encodeURIComponent(s.name),{method:'POST'});};\"",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L359:C13",
+      "file": "src/main.cpp",
+      "line": 359,
+      "col": 13,
+      "en": "g.appendChild(b);});} load();",
+      "ctx": "\"g.appendChild(b);});} load();\"",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L360:C13",
+      "file": "src/main.cpp",
+      "line": 360,
+      "col": 13,
+      "en": "</script></body></html>",
+      "ctx": "\"</script></body></html>\");",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L361:C28",
+      "file": "src/main.cpp",
+      "line": 361,
+      "col": 28,
+      "en": "text/html; charset=utf-8",
+      "ctx": "g_server.send(200, \"text/html; charset=utf-8\", html);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L364:C17",
+      "file": "src/main.cpp",
+      "line": 364,
+      "col": 17,
+      "en": "/api/status",
+      "ctx": "g_server.on(\"/api/status\", HTTP_GET, []() {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L366:C13",
+      "file": "src/main.cpp",
+      "line": 366,
+      "col": 13,
+      "en": "ok",
+      "ctx": "doc[\"ok\"] = true;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L367:C13",
+      "file": "src/main.cpp",
+      "line": 367,
+      "col": 13,
+      "en": "device",
+      "ctx": "doc[\"device\"] = g_cfg.device_name;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L368:C13",
+      "file": "src/main.cpp",
+      "line": 368,
+      "col": 13,
+      "en": "ip",
+      "ctx": "doc[\"ip\"] = WiFi.localIP().toString();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L369:C13",
+      "file": "src/main.cpp",
+      "line": 369,
+      "col": 13,
+      "en": "rssi",
+      "ctx": "doc[\"rssi\"] = WiFi.RSSI();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L370:C13",
+      "file": "src/main.cpp",
+      "line": 370,
+      "col": 13,
+      "en": "battery_pct",
+      "ctx": "doc[\"battery_pct\"] = M5.Power.getBatteryLevel();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L371:C13",
+      "file": "src/main.cpp",
+      "line": 371,
+      "col": 13,
+      "en": "battery_mv",
+      "ctx": "doc[\"battery_mv\"] = M5.Power.getBatteryVoltage();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L372:C13",
+      "file": "src/main.cpp",
+      "line": 372,
+      "col": 13,
+      "en": "sd_ok",
+      "ctx": "doc[\"sd_ok\"] = g_sdOk;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L373:C13",
+      "file": "src/main.cpp",
+      "line": 373,
+      "col": 13,
+      "en": "kb_online",
+      "ctx": "doc[\"kb_online\"] = g_kbOnline;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L374:C13",
+      "file": "src/main.cpp",
+      "line": 374,
+      "col": 13,
+      "en": "signal_count",
+      "ctx": "doc[\"signal_count\"] = g_signals.size();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L375:C13",
+      "file": "src/main.cpp",
+      "line": 375,
+      "col": 13,
+      "en": "rx_count",
+      "ctx": "doc[\"rx_count\"] = g_rxCount;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L376:C13",
+      "file": "src/main.cpp",
+      "line": 376,
+      "col": 13,
+      "en": "tx_count",
+      "ctx": "doc[\"tx_count\"] = g_txCount;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L379:C28",
+      "file": "src/main.cpp",
+      "line": 379,
+      "col": 28,
+      "en": "application/json",
+      "ctx": "g_server.send(200, \"application/json\", out);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L382:C17",
+      "file": "src/main.cpp",
+      "line": 382,
+      "col": 17,
+      "en": "/api/signals",
+      "ctx": "g_server.on(\"/api/signals\", HTTP_GET, []() {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L384:C13",
+      "file": "src/main.cpp",
+      "line": 384,
+      "col": 13,
+      "en": "ok",
+      "ctx": "doc[\"ok\"] = true;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L385:C13",
+      "file": "src/main.cpp",
+      "line": 385,
+      "col": 13,
+      "en": "ip",
+      "ctx": "doc[\"ip\"] = WiFi.localIP().toString();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L386:C13",
+      "file": "src/main.cpp",
+      "line": 386,
+      "col": 13,
+      "en": "battery_pct",
+      "ctx": "doc[\"battery_pct\"] = M5.Power.getBatteryLevel();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L387:C29",
+      "file": "src/main.cpp",
+      "line": 387,
+      "col": 29,
+      "en": "signals",
+      "ctx": "JsonArray arr = doc[\"signals\"].to<JsonArray>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L390:C15",
+      "file": "src/main.cpp",
+      "line": 390,
+      "col": 15,
+      "en": "name",
+      "ctx": "o[\"name\"] = s.name;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L391:C15",
+      "file": "src/main.cpp",
+      "line": 391,
+      "col": 15,
+      "en": "protocol",
+      "ctx": "o[\"protocol\"] = s.protocol;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L393:C46",
+      "file": "src/main.cpp",
+      "line": 393,
+      "col": 46,
+      "en": "0x%06lX",
+      "ctx": "snprintf(hexBuf, sizeof(hexBuf), \"0x%06lX\", (unsigned long)s.code);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L394:C15",
+      "file": "src/main.cpp",
+      "line": 394,
+      "col": 15,
+      "en": "code",
+      "ctx": "o[\"code\"] = hexBuf;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L395:C15",
+      "file": "src/main.cpp",
+      "line": 395,
+      "col": 15,
+      "en": "pulse_us",
+      "ctx": "o[\"pulse_us\"] = s.pulse_us;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L396:C15",
+      "file": "src/main.cpp",
+      "line": 396,
+      "col": 15,
+      "en": "webhook_event",
+      "ctx": "o[\"webhook_event\"] = s.webhook_event;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L400:C28",
+      "file": "src/main.cpp",
+      "line": 400,
+      "col": 28,
+      "en": "application/json",
+      "ctx": "g_server.send(200, \"application/json\", out);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L405:C29",
+      "file": "src/main.cpp",
+      "line": 405,
+      "col": 29,
+      "en": "name",
+      "ctx": "if (g_server.hasArg(\"name\")) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L406:C42",
+      "file": "src/main.cpp",
+      "line": 406,
+      "col": 42,
+      "en": "name",
+      "ctx": "String target = g_server.arg(\"name\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L412:C51",
+      "file": "src/main.cpp",
+      "line": 412,
+      "col": 51,
+      "en": "application/json",
+      "ctx": "g_server.send(ok ? 200 : 500, \"application/json\", ok ? \"{\\\"ok\\\":true}\" : \"{\\\"ok\\\":false}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L412:C76",
+      "file": "src/main.cpp",
+      "line": 412,
+      "col": 76,
+      "en": "{\\\"ok\\\":true}",
+      "ctx": "g_server.send(ok ? 200 : 500, \"application/json\", ok ? \"{\\\"ok\\\":true}\" : \"{\\\"ok\\\":false}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L412:C94",
+      "file": "src/main.cpp",
+      "line": 412,
+      "col": 94,
+      "en": "{\\\"ok\\\":false}",
+      "ctx": "g_server.send(ok ? 200 : 500, \"application/json\", ok ? \"{\\\"ok\\\":true}\" : \"{\\\"ok\\\":false}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L416:C32",
+      "file": "src/main.cpp",
+      "line": 416,
+      "col": 32,
+      "en": "application/json",
+      "ctx": "g_server.send(404, \"application/json\", \"{\\\"ok\\\":false,\\\"error\\\":\\\"signal not found\\\"}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L416:C52",
+      "file": "src/main.cpp",
+      "line": 416,
+      "col": 52,
+      "en": "{\\\"ok\\\":false,\\\"error\\\":\\\"signal not found\\\"}",
+      "ctx": "g_server.send(404, \"application/json\", \"{\\\"ok\\\":false,\\\"error\\\":\\\"signal not found\\\"}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L419:C29",
+      "file": "src/main.cpp",
+      "line": 419,
+      "col": 29,
+      "en": "code",
+      "ctx": "if (g_server.hasArg(\"code\")) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L420:C50",
+      "file": "src/main.cpp",
+      "line": 420,
+      "col": 50,
+      "en": "code",
+      "ctx": "uint32_t code = strtoul(g_server.arg(\"code\").c_str(), nullptr, 0);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L421:C46",
+      "file": "src/main.cpp",
+      "line": 421,
+      "col": 46,
+      "en": "pulse",
+      "ctx": "uint16_t pulse = g_server.hasArg(\"pulse\") ? (uint16_t)g_server.arg(\"pulse\").toInt() : 350;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L421:C80",
+      "file": "src/main.cpp",
+      "line": 421,
+      "col": 80,
+      "en": "pulse",
+      "ctx": "uint16_t pulse = g_server.hasArg(\"pulse\") ? (uint16_t)g_server.arg(\"pulse\").toInt() : 350;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L422:C44",
+      "file": "src/main.cpp",
+      "line": 422,
+      "col": 44,
+      "en": "repeats",
+      "ctx": "uint8_t reps = g_server.hasArg(\"repeats\") ? (uint8_t)g_server.arg(\"repeats\").toInt() : 4;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L422:C79",
+      "file": "src/main.cpp",
+      "line": 422,
+      "col": 79,
+      "en": "repeats",
+      "ctx": "uint8_t reps = g_server.hasArg(\"repeats\") ? (uint8_t)g_server.arg(\"repeats\").toInt() : 4;",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L429:C94",
+      "file": "src/main.cpp",
+      "line": 429,
+      "col": 94,
+      "en": "OK",
+      "ctx": "snprintf(msg, sizeof(msg), \"API TX EV1527 0x%06lX %s\", (unsigned long)code, ok ? \"OK\" : \"FAIL\");",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L432:C43",
+      "file": "src/main.cpp",
+      "line": 432,
+      "col": 43,
+      "en": "application/json",
+      "ctx": "g_server.send(ok ? 200 : 500, \"application/json\", ok ? \"{\\\"ok\\\":true}\" : \"{\\\"ok\\\":false}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L432:C68",
+      "file": "src/main.cpp",
+      "line": 432,
+      "col": 68,
+      "en": "{\\\"ok\\\":true}",
+      "ctx": "g_server.send(ok ? 200 : 500, \"application/json\", ok ? \"{\\\"ok\\\":true}\" : \"{\\\"ok\\\":false}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L432:C86",
+      "file": "src/main.cpp",
+      "line": 432,
+      "col": 86,
+      "en": "{\\\"ok\\\":false}",
+      "ctx": "g_server.send(ok ? 200 : 500, \"application/json\", ok ? \"{\\\"ok\\\":true}\" : \"{\\\"ok\\\":false}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L435:C28",
+      "file": "src/main.cpp",
+      "line": 435,
+      "col": 28,
+      "en": "application/json",
+      "ctx": "g_server.send(400, \"application/json\", \"{\\\"ok\\\":false,\\\"error\\\":\\\"pass ?name= or ?code=\\\"}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L435:C48",
+      "file": "src/main.cpp",
+      "line": 435,
+      "col": 48,
+      "en": "{\\\"ok\\\":false,\\\"error\\\":\\\"pass ?name= or ?code=\\\"}",
+      "ctx": "g_server.send(400, \"application/json\", \"{\\\"ok\\\":false,\\\"error\\\":\\\"pass ?name= or ?code=\\\"}\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L438:C17",
+      "file": "src/main.cpp",
+      "line": 438,
+      "col": 17,
+      "en": "/api/tx",
+      "ctx": "g_server.on(\"/api/tx\", HTTP_POST, handleTx);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L439:C17",
+      "file": "src/main.cpp",
+      "line": 439,
+      "col": 17,
+      "en": "/api/tx",
+      "ctx": "g_server.on(\"/api/tx\", HTTP_GET, handleTx);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L463:C23",
+      "file": "src/main.cpp",
+      "line": 463,
+      "col": 23,
+      "en": "OK",
+      "ctx": "g_sdOk ? \"OK\" : \"NO\", g_kbOnline ? \"OK\" : \"NO\", (long)M5.Power.getBatteryLevel());",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L463:C30",
+      "file": "src/main.cpp",
+      "line": 463,
+      "col": 30,
+      "en": "NO",
+      "ctx": "g_sdOk ? \"OK\" : \"NO\", g_kbOnline ? \"OK\" : \"NO\", (long)M5.Power.getBatteryLevel());",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L463:C49",
+      "file": "src/main.cpp",
+      "line": 463,
+      "col": 49,
+      "en": "OK",
+      "ctx": "g_sdOk ? \"OK\" : \"NO\", g_kbOnline ? \"OK\" : \"NO\", (long)M5.Power.getBatteryLevel());",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L463:C56",
+      "file": "src/main.cpp",
+      "line": 463,
+      "col": 56,
+      "en": "NO",
+      "ctx": "g_sdOk ? \"OK\" : \"NO\", g_kbOnline ? \"OK\" : \"NO\", (long)M5.Power.getBatteryLevel());",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L559:C27",
+      "file": "src/main.cpp",
+      "line": 559,
+      "col": 27,
+      "en": "_",
+      "ctx": "d.print(g_nameInput + \"_\");",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L621:C27",
+      "file": "src/main.cpp",
+      "line": 621,
+      "col": 27,
+      "en": "EV1527",
+      "ctx": "if (s.protocol == \"EV1527\") {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L622:C22",
+      "file": "src/main.cpp",
+      "line": 622,
+      "col": 22,
+      "en": "EV1527  0x%06lX (%uus)",
+      "ctx": "d.printf(\"EV1527  0x%06lX (%uus)\", (unsigned long)s.code, (unsigned)s.pulse_us);",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L698:C59",
+      "file": "src/main.cpp",
+      "line": 698,
+      "col": 59,
+      "en": "'.",
+      "ctx": "g_toast = \"Deleted '\" + removed + \"'.\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L746:C37",
+      "file": "src/main.cpp",
+      "line": 746,
+      "col": 37,
+      "en": "enter",
+      "ctx": "if (strcasecmp(ev.str_data, \"enter\") == 0 || c0 == '\\r' || c0 == '\\n') {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L749:C44",
+      "file": "src/main.cpp",
+      "line": 749,
+      "col": 44,
+      "en": "esc",
+      "ctx": "} else if (strcasecmp(ev.str_data, \"esc\") == 0 || c0 == 0x1B) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L750:C27",
+      "file": "src/main.cpp",
+      "line": 750,
+      "col": 27,
+      "en": "",
+      "ctx": "g_nameInput = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L752:C44",
+      "file": "src/main.cpp",
+      "line": 752,
+      "col": 44,
+      "en": "backspace",
+      "ctx": "} else if (strcasecmp(ev.str_data, \"backspace\") == 0 || strcasecmp(ev.str_data, \"del\") == 0 ||",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L752:C89",
+      "file": "src/main.cpp",
+      "line": 752,
+      "col": 89,
+      "en": "del",
+      "ctx": "} else if (strcasecmp(ev.str_data, \"backspace\") == 0 || strcasecmp(ev.str_data, \"del\") == 0 ||",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L808:C53",
+      "file": "src/main.cpp",
+      "line": 808,
+      "col": 53,
+      "en": "] http://",
+      "ctx": "g_toast = \"Wi-Fi [\" + g_cfg.wifi_ssid + \"] http://\" + WiFi.localIP().toString() + \"/\";",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L808:C95",
+      "file": "src/main.cpp",
+      "line": 808,
+      "col": 95,
+      "en": "/",
+      "ctx": "g_toast = \"Wi-Fi [\" + g_cfg.wifi_ssid + \"] http://\" + WiFi.localIP().toString() + \"/\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/rf433_rmt.h:L6:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 6,
+      "col": 10,
+      "en": "driver/rmt_rx.h",
+      "ctx": "#include \"driver/rmt_rx.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L7:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 7,
+      "col": 10,
+      "en": "driver/rmt_tx.h",
+      "ctx": "#include \"driver/rmt_tx.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L8:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 8,
+      "col": 10,
+      "en": "freertos/FreeRTOS.h",
+      "ctx": "#include \"freertos/FreeRTOS.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L9:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 9,
+      "col": 10,
+      "en": "freertos/queue.h",
+      "ctx": "#include \"freertos/queue.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L21:C25",
+      "file": "src/rf433_rmt.h",
+      "line": 21,
+      "col": 25,
+      "en": "RAW",
+      "ctx": "char protocol[24] = \"RAW\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/rf433_rmt.h:L231:C39",
+      "file": "src/rf433_rmt.h",
+      "line": 231,
+      "col": 39,
+      "en": "EV1527/PT2262",
+      "ctx": "strncpy(res.protocol, \"EV1527/PT2262\", sizeof(res.protocol) - 1);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L24:C24",
+      "file": "src/tab5_common.h",
+      "line": 24,
+      "col": 24,
+      "en": "",
+      "ctx": "String wifi_ssid = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/tab5_common.h:L25:C24",
+      "file": "src/tab5_common.h",
+      "line": 25,
+      "col": 24,
+      "en": "",
+      "ctx": "String wifi_pass = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/tab5_common.h:L27:C25",
+      "file": "src/tab5_common.h",
+      "line": 27,
+      "col": 25,
+      "en": "",
+      "ctx": "String bridge_url = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/tab5_common.h:L28:C22",
+      "file": "src/tab5_common.h",
+      "line": 28,
+      "col": 22,
+      "en": "",
+      "ctx": "String api_key = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/tab5_common.h:L29:C26",
+      "file": "src/tab5_common.h",
+      "line": 29,
+      "col": 26,
+      "en": "tab5-desk",
+      "ctx": "String device_name = \"tab5-desk\";",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/tab5_common.h:L41:C22",
+      "file": "src/tab5_common.h",
+      "line": 41,
+      "col": 22,
+      "en": "/sdcard",
+      "ctx": "if (SD_MMC.begin(\"/sdcard\", false, false, SDMMC_FREQ_DEFAULT)) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L42:C24",
+      "file": "src/tab5_common.h",
+      "line": 42,
+      "col": 24,
+      "en": "[SD_MMC] Mounted in 4-bit mode.",
+      "ctx": "Serial.println(\"[SD_MMC] Mounted in 4-bit mode.\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L45:C20",
+      "file": "src/tab5_common.h",
+      "line": 45,
+      "col": 20,
+      "en": "[SD_MMC] 4-bit mount failed, retrying 1-bit mode...",
+      "ctx": "Serial.println(\"[SD_MMC] 4-bit mount failed, retrying 1-bit mode...\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L46:C22",
+      "file": "src/tab5_common.h",
+      "line": 46,
+      "col": 22,
+      "en": "/sdcard",
+      "ctx": "if (SD_MMC.begin(\"/sdcard\", true, false, SDMMC_FREQ_PROBING)) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L47:C24",
+      "file": "src/tab5_common.h",
+      "line": 47,
+      "col": 24,
+      "en": "[SD_MMC] Mounted in 1-bit fallback mode.",
+      "ctx": "Serial.println(\"[SD_MMC] Mounted in 1-bit fallback mode.\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L50:C20",
+      "file": "src/tab5_common.h",
+      "line": 50,
+      "col": 20,
+      "en": "[SD_MMC] Mount FAILED (insert FAT32 microSD).",
+      "ctx": "Serial.println(\"[SD_MMC] Mount FAILED (insert FAT32 microSD).\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L54:C69",
+      "file": "src/tab5_common.h",
+      "line": 54,
+      "col": 69,
+      "en": "/tab5_config.json",
+      "ctx": "inline bool loadConfigFromSd(Tab5AppConfig& cfg, const char* path = \"/tab5_config.json\") {",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/tab5_common.h:L56:C23",
+      "file": "src/tab5_common.h",
+      "line": 56,
+      "col": 23,
+      "en": "[CFG] %s not found on SD card; using defaults.\\n",
+      "ctx": "Serial.printf(\"[CFG] %s not found on SD card; using defaults.\\n\", path);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L66:C23",
+      "file": "src/tab5_common.h",
+      "line": 66,
+      "col": 23,
+      "en": "[CFG] JSON parse error: %s\\n",
+      "ctx": "Serial.printf(\"[CFG] JSON parse error: %s\\n\", err.c_str());",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L70:C13",
+      "file": "src/tab5_common.h",
+      "line": 70,
+      "col": 13,
+      "en": "wifi_ssid",
+      "ctx": "if (doc[\"wifi_ssid\"].is<const char*>()) cfg.wifi_ssid = doc[\"wifi_ssid\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L70:C65",
+      "file": "src/tab5_common.h",
+      "line": 70,
+      "col": 65,
+      "en": "wifi_ssid",
+      "ctx": "if (doc[\"wifi_ssid\"].is<const char*>()) cfg.wifi_ssid = doc[\"wifi_ssid\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L71:C13",
+      "file": "src/tab5_common.h",
+      "line": 71,
+      "col": 13,
+      "en": "wifi_pass",
+      "ctx": "if (doc[\"wifi_pass\"].is<const char*>()) cfg.wifi_pass = doc[\"wifi_pass\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L71:C65",
+      "file": "src/tab5_common.h",
+      "line": 71,
+      "col": 65,
+      "en": "wifi_pass",
+      "ctx": "if (doc[\"wifi_pass\"].is<const char*>()) cfg.wifi_pass = doc[\"wifi_pass\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L74:C13",
+      "file": "src/tab5_common.h",
+      "line": 74,
+      "col": 13,
+      "en": "wifi_list",
+      "ctx": "if (doc[\"wifi_list\"].is<JsonArray>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L75:C33",
+      "file": "src/tab5_common.h",
+      "line": 75,
+      "col": 33,
+      "en": "wifi_list",
+      "ctx": "for (JsonObject w : doc[\"wifi_list\"].as<JsonArray>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L76:C31",
+      "file": "src/tab5_common.h",
+      "line": 76,
+      "col": 31,
+      "en": "ssid",
+      "ctx": "const char* s = w[\"ssid\"] | \"\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L76:C41",
+      "file": "src/tab5_common.h",
+      "line": 76,
+      "col": 41,
+      "en": "",
+      "ctx": "const char* s = w[\"ssid\"] | \"\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L77:C31",
+      "file": "src/tab5_common.h",
+      "line": 77,
+      "col": 31,
+      "en": "pass",
+      "ctx": "const char* p = w[\"pass\"] | \"\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L77:C41",
+      "file": "src/tab5_common.h",
+      "line": 77,
+      "col": 41,
+      "en": "",
+      "ctx": "const char* p = w[\"pass\"] | \"\";",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L94:C13",
+      "file": "src/tab5_common.h",
+      "line": 94,
+      "col": 13,
+      "en": "bridge_url",
+      "ctx": "if (doc[\"bridge_url\"].is<const char*>()) cfg.bridge_url = doc[\"bridge_url\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L94:C67",
+      "file": "src/tab5_common.h",
+      "line": 94,
+      "col": 67,
+      "en": "bridge_url",
+      "ctx": "if (doc[\"bridge_url\"].is<const char*>()) cfg.bridge_url = doc[\"bridge_url\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L95:C13",
+      "file": "src/tab5_common.h",
+      "line": 95,
+      "col": 13,
+      "en": "api_key",
+      "ctx": "if (doc[\"api_key\"].is<const char*>()) cfg.api_key = doc[\"api_key\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L95:C61",
+      "file": "src/tab5_common.h",
+      "line": 95,
+      "col": 61,
+      "en": "api_key",
+      "ctx": "if (doc[\"api_key\"].is<const char*>()) cfg.api_key = doc[\"api_key\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L96:C13",
+      "file": "src/tab5_common.h",
+      "line": 96,
+      "col": 13,
+      "en": "device_name",
+      "ctx": "if (doc[\"device_name\"].is<const char*>()) cfg.device_name = doc[\"device_name\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L96:C69",
+      "file": "src/tab5_common.h",
+      "line": 96,
+      "col": 69,
+      "en": "device_name",
+      "ctx": "if (doc[\"device_name\"].is<const char*>()) cfg.device_name = doc[\"device_name\"].as<const char*>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L97:C13",
+      "file": "src/tab5_common.h",
+      "line": 97,
+      "col": 13,
+      "en": "poll_interval_sec",
+      "ctx": "if (doc[\"poll_interval_sec\"].is<uint32_t>()) cfg.poll_interval_sec = max<uint32_t>(5, doc[\"poll_interval_sec\"].as<uint32_t>());",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L97:C95",
+      "file": "src/tab5_common.h",
+      "line": 97,
+      "col": 95,
+      "en": "poll_interval_sec",
+      "ctx": "if (doc[\"poll_interval_sec\"].is<uint32_t>()) cfg.poll_interval_sec = max<uint32_t>(5, doc[\"poll_interval_sec\"].as<uint32_t>());",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L98:C13",
+      "file": "src/tab5_common.h",
+      "line": 98,
+      "col": 13,
+      "en": "forward_all_rf_rx",
+      "ctx": "if (doc[\"forward_all_rf_rx\"].is<bool>()) cfg.forward_all_rf_rx = doc[\"forward_all_rf_rx\"].as<bool>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L98:C74",
+      "file": "src/tab5_common.h",
+      "line": 98,
+      "col": 74,
+      "en": "forward_all_rf_rx",
+      "ctx": "if (doc[\"forward_all_rf_rx\"].is<bool>()) cfg.forward_all_rf_rx = doc[\"forward_all_rf_rx\"].as<bool>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L99:C13",
+      "file": "src/tab5_common.h",
+      "line": 99,
+      "col": 13,
+      "en": "alert_sound_enabled",
+      "ctx": "if (doc[\"alert_sound_enabled\"].is<bool>()) cfg.alert_sound_enabled = doc[\"alert_sound_enabled\"].as<bool>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L99:C78",
+      "file": "src/tab5_common.h",
+      "line": 99,
+      "col": 78,
+      "en": "alert_sound_enabled",
+      "ctx": "if (doc[\"alert_sound_enabled\"].is<bool>()) cfg.alert_sound_enabled = doc[\"alert_sound_enabled\"].as<bool>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L100:C13",
+      "file": "src/tab5_common.h",
+      "line": 100,
+      "col": 13,
+      "en": "alert_rf433_code",
+      "ctx": "if (doc[\"alert_rf433_code\"].is<const char*>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L101:C44",
+      "file": "src/tab5_common.h",
+      "line": 101,
+      "col": 44,
+      "en": "alert_rf433_code",
+      "ctx": "cfg.alert_rf433_code = strtoul(doc[\"alert_rf433_code\"].as<const char*>(), nullptr, 0);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L102:C20",
+      "file": "src/tab5_common.h",
+      "line": 102,
+      "col": 20,
+      "en": "alert_rf433_code",
+      "ctx": "} else if (doc[\"alert_rf433_code\"].is<uint32_t>()) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L103:C36",
+      "file": "src/tab5_common.h",
+      "line": 103,
+      "col": 36,
+      "en": "alert_rf433_code",
+      "ctx": "cfg.alert_rf433_code = doc[\"alert_rf433_code\"].as<uint32_t>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L105:C13",
+      "file": "src/tab5_common.h",
+      "line": 105,
+      "col": 13,
+      "en": "alert_rf433_pulse",
+      "ctx": "if (doc[\"alert_rf433_pulse\"].is<uint16_t>()) cfg.alert_rf433_pulse = doc[\"alert_rf433_pulse\"].as<uint16_t>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L105:C78",
+      "file": "src/tab5_common.h",
+      "line": 105,
+      "col": 78,
+      "en": "alert_rf433_pulse",
+      "ctx": "if (doc[\"alert_rf433_pulse\"].is<uint16_t>()) cfg.alert_rf433_pulse = doc[\"alert_rf433_pulse\"].as<uint16_t>();",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L107:C36",
+      "file": "src/tab5_common.h",
+      "line": 107,
+      "col": 36,
+      "en": "/",
+      "ctx": "while (cfg.bridge_url.endsWith(\"/\")) {",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/tab5_common.h:L111:C19",
+      "file": "src/tab5_common.h",
+      "line": 111,
+      "col": 19,
+      "en": "[CFG] Loaded: %u Wi-Fi profiles, bridge='%s'\\n",
+      "ctx": "Serial.printf(\"[CFG] Loaded: %u Wi-Fi profiles, bridge='%s'\\n\",",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L130:C24",
+      "file": "src/tab5_common.h",
+      "line": 130,
+      "col": 24,
+      "en": "[WiFi] No SSID configured in /tab5_config.json.",
+      "ctx": "Serial.println(\"[WiFi] No SSID configured in /tab5_config.json.\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L157:C23",
+      "file": "src/tab5_common.h",
+      "line": 157,
+      "col": 23,
+      "en": "[WiFi] Trying SSID '%s'...\\n",
+      "ctx": "Serial.printf(\"[WiFi] Trying SSID '%s'...\\n\", cred.ssid.c_str());",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L167:C27",
+      "file": "src/tab5_common.h",
+      "line": 167,
+      "col": 27,
+      "en": "[WiFi] Connected to '%s'! IP=%s RSSI=%d\\n",
+      "ctx": "Serial.printf(\"[WiFi] Connected to '%s'! IP=%s RSSI=%d\\n\",",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/tab5_common.h:L172:C20",
+      "file": "src/tab5_common.h",
+      "line": 172,
+      "col": 20,
+      "en": "[WiFi] All configured SSIDs failed/timed out.",
+      "ctx": "Serial.println(\"[WiFi] All configured SSIDs failed/timed out.\");",
+      "reason": "non-ui-line"
+    }
+  ]
+}

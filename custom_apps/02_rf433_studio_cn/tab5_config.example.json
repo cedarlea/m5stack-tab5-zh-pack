@@ -1,0 +1,10 @@
+{
+  "_comment": "复制为 SD 卡根目录的 tab5_config.json 后再填写真实值。请勿把真实密码提交到任何仓库。",
+  "wifi_list": [
+    {"ssid": "YOUR_2G4_WIFI_SSID", "pass": "YOUR_WIFI_PASSWORD"}
+  ],
+  "bridge_url": "",
+  "api_key": "",
+  "device_name": "tab5-desk",
+  "forward_all_rf_rx": false
+}

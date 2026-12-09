@@ -1,0 +1,591 @@
+{
+  "entries": [
+    {
+      "id": "src/main.cpp:L36:C28",
+      "file": "src/main.cpp",
+      "line": 36,
+      "col": 28,
+      "en": "Press any key on Tab5 Keyboard...",
+      "ctx": "String g_kbLastEventInfo = \"Press any key on Tab5 Keyboard...\";"
+    },
+    {
+      "id": "src/main.cpp:L39:C18",
+      "file": "src/main.cpp",
+      "line": 39,
+      "col": 18,
+      "en": "Ready. Connect RF433R/T on Grove Port A & Keyboard on Ext.Port1.",
+      "ctx": "String g_toast = \"Ready. Connect RF433R/T on Grove Port A & Keyboard on Ext.Port1.\";"
+    },
+    {
+      "id": "src/main.cpp:L84:C44",
+      "file": "src/main.cpp",
+      "line": 84,
+      "col": 44,
+      "en": "TX EV1527",
+      "ctx": "{16,   SCREEN_H - BOT_H + 12, 200, 64, \"TX EV1527\",  0x03EF},"
+    },
+    {
+      "id": "src/main.cpp:L85:C44",
+      "file": "src/main.cpp",
+      "line": 85,
+      "col": 44,
+      "en": "REPLAY RX",
+      "ctx": "{228,  SCREEN_H - BOT_H + 12, 200, 64, \"REPLAY RX\",  0x05E0},"
+    },
+    {
+      "id": "src/main.cpp:L86:C44",
+      "file": "src/main.cpp",
+      "line": 86,
+      "col": 44,
+      "en": "CLEAR RX",
+      "ctx": "{440,  SCREEN_H - BOT_H + 12, 180, 64, \"CLEAR RX\",   0x7BEF},"
+    },
+    {
+      "id": "src/main.cpp:L87:C44",
+      "file": "src/main.cpp",
+      "line": 87,
+      "col": 44,
+      "en": "KB RGB LED",
+      "ctx": "{632,  SCREEN_H - BOT_H + 12, 200, 64, \"KB RGB LED\", 0xD81F},"
+    },
+    {
+      "id": "src/main.cpp:L88:C44",
+      "file": "src/main.cpp",
+      "line": 88,
+      "col": 44,
+      "en": "BEEP TEST",
+      "ctx": "{844,  SCREEN_H - BOT_H + 12, 190, 64, \"BEEP TEST\",  0xFD20},"
+    },
+    {
+      "id": "src/main.cpp:L89:C44",
+      "file": "src/main.cpp",
+      "line": 89,
+      "col": 44,
+      "en": "RESCAN KB",
+      "ctx": "{1046, SCREEN_H - BOT_H + 12, 218, 64, \"RESCAN KB\",  0x4A69},"
+    },
+    {
+      "id": "src/main.cpp:L112:C19",
+      "file": "src/main.cpp",
+      "line": 112,
+      "col": 19,
+      "en": "Tab5 Keyboard ONLINE at 0x6D (Wire1 GPIO0/1).",
+      "ctx": "g_toast = \"Tab5 Keyboard ONLINE at 0x6D (Wire1 GPIO0/1).\";"
+    },
+    {
+      "id": "src/main.cpp:L114:C19",
+      "file": "src/main.cpp",
+      "line": 114,
+      "col": 19,
+      "en": "Tab5 Keyboard not detected at 0x6D (snap onto Ext.Port1 & tap RESCAN).",
+      "ctx": "g_toast = \"Tab5 Keyboard not detected at 0x6D (snap onto Ext.Port1 & tap RESCAN).\";"
+    },
+    {
+      "id": "src/main.cpp:L126:C13",
+      "file": "src/main.cpp",
+      "line": 126,
+      "col": 13,
+      "en": "M5Stack Tab5 Bring-up & RF433 TestBench",
+      "ctx": "d.print(\"M5Stack Tab5 Bring-up & RF433 TestBench\");"
+    },
+    {
+      "id": "src/main.cpp:L138:C14",
+      "file": "src/main.cpp",
+      "line": 138,
+      "col": 14,
+      "en": "BAT: %ld%% (%ldmV %ldmA)   IMU: %.2f, %.2f, %.2f   RF TX:G%d RX:G%d   ",
+      "ctx": "d.printf(\"BAT: %ld%% (%ldmV %ldmA)   IMU: %.2f, %.2f, %.2f   RF TX:G%d RX:G%d   \","
+    },
+    {
+      "id": "src/main.cpp:L148:C18",
+      "file": "src/main.cpp",
+      "line": 148,
+      "col": 18,
+      "en": "KB OK v%u",
+      "ctx": "d.printf(\"KB OK v%u\", g_kbVersion);"
+    },
+    {
+      "id": "src/main.cpp:L150:C17",
+      "file": "src/main.cpp",
+      "line": 150,
+      "col": 17,
+      "en": "KB OFFLINE",
+      "ctx": "d.print(\"KB OFFLINE\");"
+    },
+    {
+      "id": "src/main.cpp:L162:C14",
+      "file": "src/main.cpp",
+      "line": 162,
+      "col": 14,
+      "en": "433.92MHz RMT Oscilloscope  |  RX:%lu  TX:%lu",
+      "ctx": "d.printf(\"433.92MHz RMT Oscilloscope  |  RX:%lu  TX:%lu\","
+    },
+    {
+      "id": "src/main.cpp:L220:C17",
+      "file": "src/main.cpp",
+      "line": 220,
+      "col": 17,
+      "en": "Waiting for 433MHz OOK/ASK signal...",
+      "ctx": "d.print(\"Waiting for 433MHz OOK/ASK signal...\");"
+    },
+    {
+      "id": "src/main.cpp:L230:C22",
+      "file": "src/main.cpp",
+      "line": 230,
+      "col": 22,
+      "en": "DECODED: %s  (%u-bit)",
+      "ctx": "d.printf(\"DECODED: %s  (%u-bit)\", g_lastRx.decoded.protocol, g_lastRx.decoded.bit_count);"
+    },
+    {
+      "id": "src/main.cpp:L233:C22",
+      "file": "src/main.cpp",
+      "line": 233,
+      "col": 22,
+      "en": "CODE: 0x%06lX   Base T: ~%lu us   Symbols: %u",
+      "ctx": "d.printf(\"CODE: 0x%06lX   Base T: ~%lu us   Symbols: %u\","
+    },
+    {
+      "id": "src/main.cpp:L240:C22",
+      "file": "src/main.cpp",
+      "line": 240,
+      "col": 22,
+      "en": "RAW CAPTURE: %u RMT symbols (non-EV1527 or partial)",
+      "ctx": "d.printf(\"RAW CAPTURE: %u RMT symbols (non-EV1527 or partial)\", (unsigned)g_lastRx.symbol_count);"
+    },
+    {
+      "id": "src/main.cpp:L243:C21",
+      "file": "src/main.cpp",
+      "line": 243,
+      "col": 21,
+      "en": "Tip: Tap [REPLAY RX] to resend exact raw pulses via RF433T.",
+      "ctx": "d.print(\"Tip: Tap [REPLAY RX] to resend exact raw pulses via RF433T.\");"
+    },
+    {
+      "id": "src/main.cpp:L248:C17",
+      "file": "src/main.cpp",
+      "line": 248,
+      "col": 17,
+      "en": "1) Point any 433MHz remote at RF433R (GPIO54 White)",
+      "ctx": "d.print(\"1) Point any 433MHz remote at RF433R (GPIO54 White)\");"
+    },
+    {
+      "id": "src/main.cpp:L250:C17",
+      "file": "src/main.cpp",
+      "line": 250,
+      "col": 17,
+      "en": "2) Or tap [TX EV1527] with Grove Hub for TX->RX loopback!",
+      "ctx": "d.print(\"2) Or tap [TX EV1527] with Grove Hub for TX->RX loopback!\");"
+    },
+    {
+      "id": "src/main.cpp:L269:C13",
+      "file": "src/main.cpp",
+      "line": 269,
+      "col": 13,
+      "en": "Tab5 70-Key Keyboard",
+      "ctx": "d.print(\"Tab5 70-Key Keyboard\");"
+    },
+    {
+      "id": "src/main.cpp:L274:C13",
+      "file": "src/main.cpp",
+      "line": 274,
+      "col": 13,
+      "en": "Bus: Ext.Port1 (GPIO0/1, INT 50, 0x6D)",
+      "ctx": "d.print(\"Bus: Ext.Port1 (GPIO0/1, INT 50, 0x6D)\");"
+    },
+    {
+      "id": "src/main.cpp:L297:C13",
+      "file": "src/main.cpp",
+      "line": 297,
+      "col": 13,
+      "en": "Last Event:",
+      "ctx": "d.print(\"Last Event:\");"
+    },
+    {
+      "id": "src/main.cpp:L305:C13",
+      "file": "src/main.cpp",
+      "line": 305,
+      "col": 13,
+      "en": "Shortcuts (when KB online):",
+      "ctx": "d.print(\"Shortcuts (when KB online):\");"
+    },
+    {
+      "id": "src/main.cpp:L307:C13",
+      "file": "src/main.cpp",
+      "line": 307,
+      "col": 13,
+      "en": "  Type anything -> Echo above",
+      "ctx": "d.print(\"  Type anything -> Echo above\");"
+    },
+    {
+      "id": "src/main.cpp:L309:C13",
+      "file": "src/main.cpp",
+      "line": 309,
+      "col": 13,
+      "en": "  Backspace / Enter -> Edit/Clear",
+      "ctx": "d.print(\"  Backspace / Enter -> Edit/Clear\");"
+    },
+    {
+      "id": "src/main.cpp:L336:C44",
+      "file": "src/main.cpp",
+      "line": 336,
+      "col": 44,
+      "en": "Sent EV1527 test code 0x%06lX on GPIO%d.",
+      "ctx": "snprintf(msg, sizeof(msg), \"Sent EV1527 test code 0x%06lX on GPIO%d.\","
+    },
+    {
+      "id": "src/main.cpp:L341:C27",
+      "file": "src/main.cpp",
+      "line": 341,
+      "col": 27,
+      "en": "RF433T transmit failed!",
+      "ctx": "g_toast = \"RF433T transmit failed!\";"
+    },
+    {
+      "id": "src/main.cpp:L350:C31",
+      "file": "src/main.cpp",
+      "line": 350,
+      "col": 31,
+      "en": "Replayed last captured raw RF433 frame (x3)!",
+      "ctx": "g_toast = \"Replayed last captured raw RF433 frame (x3)!\";"
+    },
+    {
+      "id": "src/main.cpp:L353:C31",
+      "file": "src/main.cpp",
+      "line": 353,
+      "col": 31,
+      "en": "Raw replay failed!",
+      "ctx": "g_toast = \"Raw replay failed!\";"
+    },
+    {
+      "id": "src/main.cpp:L356:C27",
+      "file": "src/main.cpp",
+      "line": 356,
+      "col": 27,
+      "en": "No captured RF frame yet. Receive a signal first.",
+      "ctx": "g_toast = \"No captured RF frame yet. Receive a signal first.\";"
+    },
+    {
+      "id": "src/main.cpp:L364:C23",
+      "file": "src/main.cpp",
+      "line": 364,
+      "col": 23,
+      "en": "Cleared RX oscilloscope buffer.",
+      "ctx": "g_toast = \"Cleared RX oscilloscope buffer.\";"
+    },
+    {
+      "id": "src/main.cpp:L370:C27",
+      "file": "src/main.cpp",
+      "line": 370,
+      "col": 27,
+      "en": "Keyboard offline — tap RESCAN KB first.",
+      "ctx": "g_toast = \"Keyboard offline — tap RESCAN KB first.\";"
+    },
+    {
+      "id": "src/main.cpp:L375:C48",
+      "file": "src/main.cpp",
+      "line": 375,
+      "col": 48,
+      "en": "RED",
+      "ctx": "static const char* names[5] = {\"RED\", \"GREEN\", \"BLUE\", \"MAGENTA\", \"OFF\"};"
+    },
+    {
+      "id": "src/main.cpp:L375:C55",
+      "file": "src/main.cpp",
+      "line": 375,
+      "col": 55,
+      "en": "GREEN",
+      "ctx": "static const char* names[5] = {\"RED\", \"GREEN\", \"BLUE\", \"MAGENTA\", \"OFF\"};"
+    },
+    {
+      "id": "src/main.cpp:L375:C64",
+      "file": "src/main.cpp",
+      "line": 375,
+      "col": 64,
+      "en": "BLUE",
+      "ctx": "static const char* names[5] = {\"RED\", \"GREEN\", \"BLUE\", \"MAGENTA\", \"OFF\"};"
+    },
+    {
+      "id": "src/main.cpp:L375:C72",
+      "file": "src/main.cpp",
+      "line": 375,
+      "col": 72,
+      "en": "MAGENTA",
+      "ctx": "static const char* names[5] = {\"RED\", \"GREEN\", \"BLUE\", \"MAGENTA\", \"OFF\"};"
+    },
+    {
+      "id": "src/main.cpp:L375:C83",
+      "file": "src/main.cpp",
+      "line": 375,
+      "col": 83,
+      "en": "OFF",
+      "ctx": "static const char* names[5] = {\"RED\", \"GREEN\", \"BLUE\", \"MAGENTA\", \"OFF\"};"
+    },
+    {
+      "id": "src/main.cpp:L379:C34",
+      "file": "src/main.cpp",
+      "line": 379,
+      "col": 34,
+      "en": "Keyboard RGB LEDs -> ",
+      "ctx": "g_toast = String(\"Keyboard RGB LEDs -> \") + names[g_rgbStep];"
+    },
+    {
+      "id": "src/main.cpp:L389:C23",
+      "file": "src/main.cpp",
+      "line": 389,
+      "col": 23,
+      "en": "Speaker beep test OK (1046Hz -> 1568Hz).",
+      "ctx": "g_toast = \"Speaker beep test OK (1046Hz -> 1568Hz).\";"
+    },
+    {
+      "id": "src/main.cpp:L455:C19",
+      "file": "src/main.cpp",
+      "line": 455,
+      "col": 19,
+      "en": "WARN: RF433 RMT init failed! Check GPIO53/54.",
+      "ctx": "g_toast = \"WARN: RF433 RMT init failed! Check GPIO53/54.\";"
+    },
+    {
+      "id": "src/main.cpp:L482:C23",
+      "file": "src/main.cpp",
+      "line": 482,
+      "col": 23,
+      "en": "Captured & decoded 433MHz frame!",
+      "ctx": "g_toast = \"Captured & decoded 433MHz frame!\";"
+    },
+    {
+      "id": "src/main.cpp:L485:C23",
+      "file": "src/main.cpp",
+      "line": 485,
+      "col": 23,
+      "en": "Captured raw 433MHz pulse train.",
+      "ctx": "g_toast = \"Captured raw 433MHz pulse train.\";"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "src/main.cpp:L4:C10",
+      "file": "src/main.cpp",
+      "line": 4,
+      "col": 10,
+      "en": "m5_tab5_keyboard.h",
+      "ctx": "#include \"m5_tab5_keyboard.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L5:C10",
+      "file": "src/main.cpp",
+      "line": 5,
+      "col": 10,
+      "en": "rf433_rmt.h",
+      "ctx": "#include \"rf433_rmt.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L35:C24",
+      "file": "src/main.cpp",
+      "line": 35,
+      "col": 24,
+      "en": "",
+      "ctx": "String g_kbTypedLine = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L68:C51",
+      "file": "src/main.cpp",
+      "line": 68,
+      "col": 51,
+      "en": "...",
+      "ctx": "while (out.length() > 0 && d.textWidth((out + \"...\").c_str()) > maxW) {",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L73:C18",
+      "file": "src/main.cpp",
+      "line": 73,
+      "col": 18,
+      "en": "...",
+      "ctx": "return out + \"...\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L291:C26",
+      "file": "src/main.cpp",
+      "line": 291,
+      "col": 26,
+      "en": "_",
+      "ctx": "d.print(displayStr + \"_\");",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L410:C42",
+      "file": "src/main.cpp",
+      "line": 410,
+      "col": 42,
+      "en": "STR mod=0x%02X len=%u data='%s'",
+      "ctx": "snprintf(info, sizeof(info), \"STR mod=0x%02X len=%u data='%s'\",",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L414:C41",
+      "file": "src/main.cpp",
+      "line": 414,
+      "col": 41,
+      "en": "backspace",
+      "ctx": "if (strcasecmp(ev.str_data, \"backspace\") == 0 || strcasecmp(ev.str_data, \"del\") == 0 ||",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L414:C86",
+      "file": "src/main.cpp",
+      "line": 414,
+      "col": 86,
+      "en": "del",
+      "ctx": "if (strcasecmp(ev.str_data, \"backspace\") == 0 || strcasecmp(ev.str_data, \"del\") == 0 ||",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L415:C37",
+      "file": "src/main.cpp",
+      "line": 415,
+      "col": 37,
+      "en": "\\b",
+      "ctx": "strcmp(ev.str_data, \"\\b\") == 0 || ev.str_data[0] == 0x08 || ev.str_data[0] == 0x7F) {",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L419:C48",
+      "file": "src/main.cpp",
+      "line": 419,
+      "col": 48,
+      "en": "enter",
+      "ctx": "} else if (strcasecmp(ev.str_data, \"enter\") == 0 || strcasecmp(ev.str_data, \"esc\") == 0 ||",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L419:C89",
+      "file": "src/main.cpp",
+      "line": 419,
+      "col": 89,
+      "en": "esc",
+      "ctx": "} else if (strcasecmp(ev.str_data, \"enter\") == 0 || strcasecmp(ev.str_data, \"esc\") == 0 ||",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L421:C33",
+      "file": "src/main.cpp",
+      "line": 421,
+      "col": 33,
+      "en": "",
+      "ctx": "g_kbTypedLine = \"\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L425:C41",
+      "file": "src/main.cpp",
+      "line": 425,
+      "col": 41,
+      "en": "[",
+      "ctx": "g_kbTypedLine += String(\"[\") + String(ev.str_data) + \"]\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L425:C70",
+      "file": "src/main.cpp",
+      "line": 425,
+      "col": 70,
+      "en": "]",
+      "ctx": "g_kbTypedLine += String(\"[\") + String(ev.str_data) + \"]\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/main.cpp:L429:C42",
+      "file": "src/main.cpp",
+      "line": 429,
+      "col": 42,
+      "en": "MODE=%d raw=0x%02X key=0x%02X",
+      "ctx": "snprintf(info, sizeof(info), \"MODE=%d raw=0x%02X key=0x%02X\",",
+      "reason": "manual-exclude"
+    },
+    {
+      "id": "src/main.cpp:L466:C20",
+      "file": "src/main.cpp",
+      "line": 466,
+      "col": 20,
+      "en": "[Tab5 Bring-up] Initialization complete.",
+      "ctx": "Serial.println(\"[Tab5 Bring-up] Initialization complete.\");",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L479:C27",
+      "file": "src/main.cpp",
+      "line": 479,
+      "col": 27,
+      "en": "[RF433 RX] %s code=0x%06lX T=%luus syms=%u\\n",
+      "ctx": "Serial.printf(\"[RF433 RX] %s code=0x%06lX T=%luus syms=%u\\n\",",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/main.cpp:L484:C27",
+      "file": "src/main.cpp",
+      "line": 484,
+      "col": 27,
+      "en": "[RF433 RX] RAW syms=%u\\n",
+      "ctx": "Serial.printf(\"[RF433 RX] RAW syms=%u\\n\", (unsigned)cap.symbol_count);",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L6:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 6,
+      "col": 10,
+      "en": "driver/rmt_rx.h",
+      "ctx": "#include \"driver/rmt_rx.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L7:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 7,
+      "col": 10,
+      "en": "driver/rmt_tx.h",
+      "ctx": "#include \"driver/rmt_tx.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L8:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 8,
+      "col": 10,
+      "en": "freertos/FreeRTOS.h",
+      "ctx": "#include \"freertos/FreeRTOS.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L9:C10",
+      "file": "src/rf433_rmt.h",
+      "line": 9,
+      "col": 10,
+      "en": "freertos/queue.h",
+      "ctx": "#include \"freertos/queue.h\"",
+      "reason": "non-ui-line"
+    },
+    {
+      "id": "src/rf433_rmt.h:L21:C25",
+      "file": "src/rf433_rmt.h",
+      "line": 21,
+      "col": 25,
+      "en": "RAW",
+      "ctx": "char protocol[24] = \"RAW\";",
+      "reason": "non-ui-literal"
+    },
+    {
+      "id": "src/rf433_rmt.h:L231:C39",
+      "file": "src/rf433_rmt.h",
+      "line": 231,
+      "col": 39,
+      "en": "EV1527/PT2262",
+      "ctx": "strncpy(res.protocol, \"EV1527/PT2262\", sizeof(res.protocol) - 1);",
+      "reason": "non-ui-line"
+    }
+  ]
+}
