@@ -1,0 +1,36 @@
+{
+  "_comment": "LOADOUT (0day1day/loadout-tab5 v1.0.0) 抽取范围。panel_*.cpp 为继承自 M5Tab5-UserDemo 的未实例化死代码，不显示在屏幕上，不纳入。网页控制台 raw string 与 loadout.conf 模板由 manual_patches 处理。",
+  "files": [
+    "app/apps/app_launcher/view/view.cpp",
+    "app/apps/app_startup_anim/app_startup_anim.cpp",
+    "platforms/tab5/main/hal/components/hal_wifi.cpp"
+  ],
+  "skip_line_re": [
+    "\\bmclog::",
+    "\\b(get|set)Setting(Str|Int)\\s*\\(",
+    "\\bconf_get\\s*\\(",
+    "\\bjson_(str|get_string)\\s*\\(",
+    "\\bsscanf\\s*\\(",
+    "\\bstd::string\\s+_tag\\b",
+    "#define\\s+(TAG|WIFI_SSID|WIFI_PASS|LOADOUT_VERSION)\\b",
+    "\\bhttpd_query_key_value\\s*\\(",
+    "\\bhttpd_resp_set_type\\s*\\(",
+    "\\bhttpd_uri_t\\b",
+    "\\bscanSdCard\\s*\\(",
+    "\\bbsp_sdcard_(de)?init\\s*\\(",
+    "\\b(opendir|fopen|mkdir|setenv)\\s*\\(",
+    "\\b(uniqueName|bootFirmwareAsync|musicPlayFile|uartMonitorSend|readTextFile|writeTextFile)\\s*\\(",
+    "\\bESP_NETIF_SNTP_DEFAULT_CONFIG\\b",
+    "\\bs_chat_hist\\.push_back\\b",
+    "\\bstd::string\\s+(body|auth|pat)\\s*=",
+    "\\bmsgs\\s*\\+=",
+    "\\bjson\\s*\\+=",
+    "\\bstatic const char\\*\\s+(months|KEYS|exts)\\b",
+    "\\blv_textarea_set_accepted_chars\\s*\\(",
+    "\\bsn\\.rfind\\s*\\(",
+    "\\bswitch|\\bcase '",
+    "\\bo \\+= ",
+    "\\bstrncpy\\s*\\(",
+    "\\bstrlen\\s*\\("
+  ]
+}

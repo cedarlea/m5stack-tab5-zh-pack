@@ -2,7 +2,20 @@
 
 把 M5Stack Tab5（ESP32-P4 + ESP32-C6）的自研固件汉化为全中文，并开源这套**可以复用到其他 Tab5 项目**的自动化汉化工具链。
 
-当前版本 **v0.1.0（工段 H0）**：两套自研固件完成全中文汉化、编译与四重验签。
+当前版本 **v0.2.0（工段 H0 + H1）**：两套自研固件完成全中文汉化、编译与四重验签；**LOADOUT 启动器**（LVGL 9）完成全中文汉化，在独立 Fork 中发布。
+
+### H1：LOADOUT 启动器中文版
+
+| 项目 | 说明 |
+| --- | --- |
+| 仓库 | [cedarlea/loadout-tab5-zh](https://github.com/cedarlea/loadout-tab5-zh)（Fork 自 [0day1day/loadout-tab5](https://github.com/0day1day/loadout-tab5) `2b10182`，MIT） |
+| 固件 | [v1.0.0-zh1 Release](https://github.com/cedarlea/loadout-tab5-zh/releases/tag/v1.0.0-zh1)：factory 整片镜像 + App 镜像（3.55 MiB，四重验签通过；预发布，尚未真机验证） |
+| 汉化范围 | 主屏 6 卡片、状态栏、锁屏/PIN、全部窗口（启动器/OTA/文件/编辑器/相机/音乐/问 AI/工具箱/设置/Wi-Fi/关于）、HAL 提示、手机网页控制台、`loadout.conf` 模板注释 |
+| 翻译 | 本地 Qwen4 翻译 180 条、0 条回退；16 条人工复核覆盖；网页控制台 21 处由确定性补丁完成 |
+| 字体 | Noto Sans SC 223 字子集，8 个字号，fallback 到同字号 Montserrat（SIL OFL 1.1） |
+| 汉化数据 | [`l10n/loadout-tab5/`](l10n/loadout-tab5/) |
+
+### H0：自研固件
 
 | 固件 | 功能 | 中文 UI | 体积 | 四重验签 |
 | --- | --- | --- | --- | --- |
@@ -53,10 +66,13 @@ esptool --chip esp32p4 -p COM3 -b 1500000 write_flash 0x10000 .\01_hw_bringup_rf
 ```text
 toolchain/
 ├── glossary.json           # 统一术语表 + 保持英文的专有名词清单
-├── extract_strings.py      # 从 M5GFX/LVGL 源码抽屏幕上显示的字面量
+├── extract_strings.py      # 从 M5GFX/LVGL 源码抽屏幕上显示的字面量（--config 指定文件与跳过规则）
+├── dump_literals.py        # 导出全部字面量，辅助设计 extract_config 跳过规则
 ├── translate_qwen4.py      # 调用本地 Qwen4（OpenAI 兼容 API）批量翻译 + 质检重试
 ├── apply_translations.py   # 按行号列号精准回填，回填前逐条校验原文
-├── code_patches.py         # 字体切换 / UTF-8 安全截断等确定性代码补丁
+├── code_patches.py         # 字体切换 / UTF-8 安全截断等确定性代码补丁（M5GFX 工程）
+├── build_lvgl_zh_font.py   # LVGL 9 中文子集字体生成（fallback + 行高对齐 + 去本机路径）
+├── loadout_patches.py      # LOADOUT 专用确定性补丁（字体替换、默认字体、网页控制台、缓冲区）
 └── verify_tab5_bin.py      # esptool 四重验签 + SHA256SUMS
 ```
 
@@ -104,6 +120,24 @@ inline void fontM(M5GFX& d) { d.setFont(&fonts::efontCN_12); d.setTextSize(1); }
 1. **UTF-8 字节截断**：原代码用 `String::substring(0, 74)` 按字节截断，会把汉字劈成半个，变成乱码或豆腐块。改用按像素宽度、按 UTF-8 字符边界回退的 `fitText()`。
 2. **按钮文字居中**：原代码用 `strlen(label) * 12` 估算英文宽度，汉字宽度不同，改用 `d.textWidth(label)`。
 
+### 中文字体（LVGL 9 路线，LOADOUT）
+LVGL 内置 `lv_font_montserrat_N` 是 `const`，运行时不能挂 fallback，所以反过来做：生成只含实际用到汉字的 `lv_font_zh_N`，让它 fallback 到同字号 Montserrat，再把界面里的字体引用整体换掉。
+
+```powershell
+# 1) 抽取（LOADOUT 用 extract_config.json 指定文件与跳过规则）
+python toolchain/extract_strings.py <loadout> l10n/loadout-tab5/strings_en.json --config l10n/loadout-tab5/extract_config.json --exclude l10n/loadout-tab5/exclude.json
+# 2) 翻译、3) 复核、4) 回填同上；回填后生成 chars.txt
+# 5) 生成字体（需要 npm 的 lv_font_conv）
+python toolchain/build_lvgl_zh_font.py --chars l10n/loadout-tab5/chars.txt --font NotoSansSC-Regular.otf --lvgl-font-dir <loadout>/dependencies/lvgl/src/font --sizes 16 18 20 22 24 28 36 44 --out-dir <loadout>/app/assets
+# 6) 确定性补丁（必须在回填之后）
+python toolchain/loadout_patches.py <loadout>
+# 7) ESP-IDF 5.4 编译 + 验签
+cd <loadout>/platforms/tab5; idf.py build
+python toolchain/verify_tab5_bin.py build/m5stack_tab5.bin
+```
+
+UTF-8 检查：汉字占 3 字节，所有写中文的 `snprintf` 固定缓冲区都按最坏长度核对过，刷机进度缓冲区由 40 扩到 64 字节。
+
 ## 四、仓库结构
 
 ```text
@@ -112,7 +146,8 @@ inline void fontM(M5GFX& d) { d.setFont(&fonts::efontCN_12); d.setTextSize(1); }
 │   └── 02_rf433_studio_cn/      # 全中文射频工作台 + Wi-Fi 网关（PlatformIO）
 ├── l10n/
 │   ├── 01_hw_bringup_cn/        # strings_en.json / strings_zh.json / 复核配置 / chars.txt
-│   └── 02_rf433_studio_cn/
+│   ├── 02_rf433_studio_cn/
+│   └── loadout-tab5/            # LOADOUT 抽取配置、译文、人工复核、223 字字表
 ├── toolchain/                   # 可复用汉化工具链
 ├── THIRD_PARTY_NOTICES.md       # 第三方组件版权与协议
 └── LICENSE                      # MIT
@@ -120,16 +155,16 @@ inline void fontM(M5GFX& d) { d.setFont(&fonts::efontCN_12); d.setTextSize(1); }
 
 ## 五、合规说明
 
-- 本仓库只发布**自研 MIT 代码**，第三方库保留原版权与协议，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 本仓库源码只含**自研 MIT 代码与汉化数据**（`l10n/loadout-tab5` 的英文原文摘自 MIT 协议的 LOADOUT），第三方库保留原版权与协议，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 固件静态链接了 LGPL-2.1 的 Arduino-ESP32 内核，因此完整应用源码与构建配置全部公开，可自行重新编译链接。
 - `.bin` 走 GitHub Releases 分发，不进 Git 历史。
-- 不包含任何第三方 Tab5 固件（LOADOUT、DECK//OS、Bruce、OrcSDR 等）；后续第三方项目汉化将在各自独立 Fork 中按其原协议发布。
+- 第三方项目的汉化源码在各自独立 Fork 中按原协议发布（H1：[loadout-tab5-zh](https://github.com/cedarlea/loadout-tab5-zh)，MIT）。本仓库 Releases 同时收录其 `.bin`，并随附 MIT、OFL、RPSL 协议与第三方声明。DECK//OS、Bruce、OrcSDR 等尚未汉化的固件不收录。
 - **无线电合规**：433.92 MHz 属于各国 ISM 频段，发射功率与占空比受当地法规约束（中国为 SRRC 微功率短距离设备规定）。本固件仅供自有设备调试、学习与家庭自动化使用，请勿用于干扰他人设备或超出当地限值的发射。
 
 ## 六、路线图
 
-- [x] **H0** 工具链 + 两套自研固件全中文（本版本）
-- [ ] **H1** LOADOUT 启动器汉化（ESP-IDF 5.5 + LVGL 9 字体 fallback 子集）
+- [x] **H0** 工具链 + 两套自研固件全中文（v0.1.0）
+- [x] **H1** LOADOUT 启动器汉化（ESP-IDF 5.4 + LVGL 9 字体 fallback 子集，v0.2.0）
 - [ ] **H2** 8 款 MIT/BSL 高频应用汉化（webradio、portable_terminal、devOS、Tab5-OS、tab5-pc、官方 Demo 等）
 - [ ] **H3** AGPL/GPL 项目独立 Fork 汉化（Bruce、OrcSDR、CarPlay-Tab5）
 - [ ] **H4** IDF 6.1 / Rust 小工具与上游 PR
@@ -138,6 +173,8 @@ inline void fontM(M5GFX& d) { d.setFont(&fonts::efontCN_12); d.setTextSize(1); }
 
 - M5Stack 提供 Tab5 硬件、M5GFX/M5Unified 与键盘驱动（MIT）
 - /efont/ The Electronic Font Open Laboratory 提供中文点阵字体
+- LOADOUT 作者（0day1day）与 M5Stack 提供启动器原版；LVGL、mooncake、smooth_ui_toolkit 提供 UI 框架
+- Adobe / Google 提供 Noto Sans SC（思源黑体）字体
 - llama.cpp 与 Qwen 提供本地推理能力
 
 > 本项目为社区汉化项目，与 M5Stack 官方无隶属关系。

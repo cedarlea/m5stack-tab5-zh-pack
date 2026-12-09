@@ -1,6 +1,6 @@
 # Third-Party Notices / 第三方组件声明
 
-本仓库原创部分（`toolchain/`、`l10n/`、`custom_apps/*/src/`、文档）采用 MIT 协议（见 `LICENSE`）。仓库源码中包含、或发布的 `.bin` 固件中静态链接了以下第三方组件，它们**保持各自原有协议**。
+本仓库原创部分（`toolchain/`、`l10n/`、`custom_apps/*/src/`、文档）采用 MIT 协议（见 `LICENSE`）；`l10n/loadout-tab5/` 中的英文原文摘自 LOADOUT（MIT，Copyright (c) 2025 M5Stack Technology CO LTD）。仓库源码中包含、或发布的 `.bin` 固件中静态链接了以下第三方组件，它们**保持各自原有协议**。
 
 ## 一、随源码分发的组件
 
@@ -80,9 +80,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## 五、未收录的第三方固件
+## 五、收录的第三方固件（Releases 附件）
 
-本仓库 **不包含、也不再分发** 任何第三方 Tab5 固件的源码或 `.bin`（如 LOADOUT、DECK//OS、Bruce、OrcSDR 等）。后续汉化的第三方项目将在各自的独立 Fork 中按原协议发布，本仓库 README 只提供链接。
+| 固件 | 源码 | 版权 | 协议 |
+| --- | --- | --- | --- |
+| LOADOUT 中文版 `loadout-tab5-zh-v1.0.0-zh1(-factory).bin` | [cedarlea/loadout-tab5-zh](https://github.com/cedarlea/loadout-tab5-zh)（Fork 自 [0day1day/loadout-tab5](https://github.com/0day1day/loadout-tab5) `2b10182`） | Copyright (c) 2025 M5Stack Technology CO LTD；汉化改动 cedarlea | MIT |
+
+该固件额外链接了以下组件，完整清单见 Fork 中的 `THIRD_PARTY_NOTICES.zh-CN.md`（随 Release 附带）：
+
+- LVGL 9.2.2（MIT，© 2021 LVGL Kft）、mooncake / smooth_ui_toolkit（MIT，© 2023 Forairaaaaa）、mooncake_log（MIT，© 2024 海底撩）
+- ESP-IDF 5.4.2 及 espressif/chmorgan 托管组件（Apache-2.0）
+- 中文字体位图：由 Noto Sans SC 子集化生成，© 2014-2021 Adobe，**SIL Open Font License 1.1**（全文见 Release 附件 `LICENSE-NotoSansSC-OFL.txt`；生成物未使用保留字体名，Noto 是 Google Inc. 的商标）
+- Helix MP3 解码器：© 1995-2004 RealNetworks, Inc.，**RealNetworks Public Source License 1.0**，未修改，源码见 <https://components.espressif.com/components/chmorgan/esp-libhelix-mp3>，协议全文见 Release 附件 `RPSL.txt`
+
+DECK//OS、Bruce、OrcSDR 等其他第三方 Tab5 固件的源码与 `.bin` **不收录**；后续汉化的第三方项目在各自独立 Fork 中按原协议发布。
 
 ## 六、商标
 

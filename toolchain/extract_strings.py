@@ -78,6 +78,13 @@ def iter_string_literals(text: str):
             i = j + 1
             continue
         if c == '"':
+            # C++11 raw string literal R"delim( ... )delim" -> skip entirely (handled by manual patches)
+            if i > 0 and text[i - 1] == "R":
+                lp = text.find("(", i)
+                delim = text[i + 1 : lp]
+                endm = text.find(")" + delim + '"', lp)
+                i = n if endm < 0 else endm + len(delim) + 2
+                continue
             j = i + 1
             while j < n and text[j] != '"':
                 if text[j] == "\n":
@@ -95,11 +102,16 @@ def offset_to_line_col(text: str, offset: int):
     return line, col
 
 
-def extract(project_dir: Path, exclude_ids: set[str]):
+def extract(project_dir: Path, exclude_ids: set[str], files: list[str] | None = None,
+            extra_skip: list[re.Pattern] | None = None):
     entries, skipped = [], []
-    src_files = sorted(
-        p for p in (project_dir / "src").rglob("*") if p.suffix in SRC_EXT
-    )
+    if files:
+        src_files = [project_dir / f for f in files]
+    else:
+        src_files = sorted(
+            p for p in (project_dir / "src").rglob("*") if p.suffix in SRC_EXT
+        )
+    line_skips = SKIP_LINE_RE + (extra_skip or [])
     for path in src_files:
         rel = path.relative_to(project_dir).as_posix()
         text = path.read_text(encoding="utf-8")
@@ -109,7 +121,7 @@ def extract(project_dir: Path, exclude_ids: set[str]):
             ctx = lines[line - 1].strip()
             eid = f"{rel}:L{line}:C{col}"
             reason = None
-            if any(r.search(ctx) for r in SKIP_LINE_RE):
+            if any(r.search(ctx) for r in line_skips):
                 reason = "non-ui-line"
             elif not literal_is_ui_candidate(body):
                 reason = "non-ui-literal"
@@ -129,13 +141,19 @@ def main():
     ap.add_argument("project_dir")
     ap.add_argument("out_json")
     ap.add_argument("--exclude", help="JSON list of entry ids to exclude after human review")
+    ap.add_argument("--config", help="JSON {files:[...], skip_line_re:[...]} for non-src/ layouts")
     a = ap.parse_args()
 
     exclude_ids: set[str] = set()
     if a.exclude and Path(a.exclude).exists():
         exclude_ids = set(json.loads(Path(a.exclude).read_text(encoding="utf-8")))
+    files, extra = None, None
+    if a.config:
+        cfg = json.loads(Path(a.config).read_text(encoding="utf-8"))
+        files = cfg.get("files")
+        extra = [re.compile(p) for p in cfg.get("skip_line_re", [])]
 
-    entries, skipped = extract(Path(a.project_dir), exclude_ids)
+    entries, skipped = extract(Path(a.project_dir), exclude_ids, files, extra)
     out = Path(a.out_json)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(

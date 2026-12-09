@@ -1,0 +1,1273 @@
+{
+  "model": "qwen4-35b-a3b",
+  "generated_at": "2026-12-09 21:48:40",
+  "stats": {
+    "total": 180,
+    "fallback_en": 0,
+    "warnings": 0,
+    "llm_calls": 9,
+    "seconds": 96.5
+  },
+  "entries": [
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L49:C6",
+      "en": "Default",
+      "zh": "默认",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L50:C6",
+      "en": "Solarized Dark",
+      "zh": "Solarized Dark",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L51:C6",
+      "en": "Solarized Light",
+      "zh": "Solarized Light",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L52:C6",
+      "en": "Amber Mono",
+      "zh": "Amber Mono",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L83:C19",
+      "en": "LAUNCHER",
+      "zh": "启动器",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L84:C19",
+      "en": "OTA UPDATE",
+      "zh": "OTA 更新",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L85:C19",
+      "en": "FILE BROWSER",
+      "zh": "文件管理",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L86:C19",
+      "en": "CAMERA",
+      "zh": "相机",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L87:C19",
+      "en": "MUSIC",
+      "zh": "音乐",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L88:C19",
+      "en": "ASK AI",
+      "zh": "问 AI",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L155:C24",
+      "en": "LAUNCHER  -  Firmwares (.bin)",
+      "zh": "启动器  -  固件 (.bin)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L166:C68",
+      "en": "Scanning SD for firmwares ...",
+      "zh": "正在扫描 SD 中的固件 ...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L182:C106",
+      "en": "  Flash failed (incompatible?)",
+      "zh": "  刷入失败 (不兼容?)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L185:C52",
+      "en": "Flashing... %d%%  (do not power off)",
+      "zh": "刷入中... %d%%  (请勿断电)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L209:C102",
+      "en": " last",
+      "zh": " 上次",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L214:C37",
+      "en": "No .bin firmwares in SD root.",
+      "zh": "SD 根目录无 .bin 固件.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L215:C37",
+      "en": "Insert an SD card with .bin firmwares.",
+      "zh": "请插入含 .bin 固件的 SD 卡.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L239:C37",
+      "en": "LCD BRIGHTNESS",
+      "zh": "LCD 亮度",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L239:C56",
+      "en": "SPEAKER VOLUME",
+      "zh": "扬声器音量",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L307:C24",
+      "en": "IMU / MOTION  -  Tilt",
+      "zh": "IMU / 运动  -  倾斜",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L361:C24",
+      "en": "I2C SCAN",
+      "zh": "I2C 扫描",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L370:C23",
+      "en": "Scanning internal I2C bus ...",
+      "zh": "正在扫描内部 I2C 总线 ...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L377:C47",
+      "en": "(none)",
+      "zh": "(无)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L386:C25",
+      "en": "Internal bus:\\n  ",
+      "zh": "内部总线:\\n  ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L387:C14",
+      "en": "\\n\\nExternal (ext.port1):\\n  ",
+      "zh": "\\n\\n外部 (ext.port1):\\n  ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L388:C14",
+      "en": "\\n\\n(keyboard TCA8418 = 0x34)",
+      "zh": "\\n\\n(键盘 TCA8418 = 0x34)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L406:C24",
+      "en": "FILE BROWSER",
+      "zh": "文件管理",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L429:C38",
+      "en": " Open",
+      "zh": " 打开",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L430:C38",
+      "en": " File",
+      "zh": " 文件",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L431:C42",
+      "en": " Dir",
+      "zh": " 目录",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L432:C38",
+      "en": " Copy",
+      "zh": " 复制",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L433:C38",
+      "en": " Cut",
+      "zh": " 剪切",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L434:C38",
+      "en": " Paste",
+      "zh": " 粘贴",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L435:C38",
+      "en": " Ren",
+      "zh": " 改名",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L436:C38",
+      "en": " Del",
+      "zh": " 删除",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L502:C53",
+      "en": "Empty folder.",
+      "zh": "文件夹为空.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L502:C71",
+      "en": "Insert an SD card.",
+      "zh": "请插入 SD 卡.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L576:C39",
+      "en": "Select a file first.",
+      "zh": "请先选择文件.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L578:C24",
+      "en": "Not a text file.",
+      "zh": "不是文本文件.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L594:C66",
+      "en": "Created ",
+      "zh": "已创建 ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L595:C24",
+      "en": "Create failed.",
+      "zh": "创建失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L601:C51",
+      "en": "Created ",
+      "zh": "已创建 ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L602:C24",
+      "en": "Mkdir failed.",
+      "zh": "建目录失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L607:C39",
+      "en": "Select a file first.",
+      "zh": "请先选择文件.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L609:C37",
+      "en": "Cut: ",
+      "zh": "剪切: ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L609:C47",
+      "en": "Copied: ",
+      "zh": "已复制: ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L613:C46",
+      "en": "Clipboard empty.",
+      "zh": "剪贴板为空.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L619:C38",
+      "en": "Moved.",
+      "zh": "已移动.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L619:C49",
+      "en": "Pasted.",
+      "zh": "已粘贴.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L619:C62",
+      "en": "Paste failed.",
+      "zh": "粘贴失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L625:C39",
+      "en": "Select a file first.",
+      "zh": "请先选择文件.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L627:C24",
+      "en": "Deleted.",
+      "zh": "已删除.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L627:C37",
+      "en": "Delete failed.",
+      "zh": "删除失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L637:C39",
+      "en": "Select a file first.",
+      "zh": "请先选择文件.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L653:C19",
+      "en": "Rename: edit, Enter = OK, Esc = cancel",
+      "zh": "重命名: 编辑, Enter = OK, Esc = 取消",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L679:C38",
+      "en": "Renamed to ",
+      "zh": "已重命名为 ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L680:C30",
+      "en": "Rename failed.",
+      "zh": "重命名失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L682:C23",
+      "en": "Rename cancelled.",
+      "zh": "重命名已取消.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L711:C36",
+      "en": "EDIT  -  ",
+      "zh": "编辑  -  ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L737:C70",
+      "en": "Keyboard ready",
+      "zh": "键盘就绪",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L738:C70",
+      "en": "Connect a USB keyboard to type",
+      "zh": "请连接 USB 键盘输入",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L745:C45",
+      "en": "Saved.",
+      "zh": "已保存.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L745:C56",
+      "en": "Save failed.",
+      "zh": "保存失败.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L748:C46",
+      "en": "  Save",
+      "zh": "  保存",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L780:C24",
+      "en": "GPIO / IO TEST",
+      "zh": "GPIO / IO 测试",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L820:C24",
+      "en": "CAMERA",
+      "zh": "相机",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L875:C24",
+      "en": "UART MONITOR",
+      "zh": "UART 监视器",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L887:C32",
+      "en": "Waiting for UART/RS485 data ...",
+      "zh": "等待 UART/RS485 数据 ...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L894:C31",
+      "en": "Send test",
+      "zh": "发送测试",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L923:C24",
+      "en": "POWER",
+      "zh": "电源",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L930:C43",
+      "en": "  POWER OFF",
+      "zh": "  关机",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L933:C27",
+      "en": "SLEEP",
+      "zh": "休眠",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L954:C24",
+      "en": "WIFI / NETWORK",
+      "zh": "Wi-Fi / 网络",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L964:C36",
+      "en": "Access Point active:\\n\\n",
+      "zh": "热点已开启:\\n\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L983:C24",
+      "en": "ABOUT",
+      "zh": "关于",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1000:C22",
+      "en": "developed by\\nidiotsandwich.club",
+      "zh": "开发者\\nidiotsandwich.club",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1017:C24",
+      "en": "SETTINGS",
+      "zh": "设置",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1027:C68",
+      "en": "Theme",
+      "zh": "主题",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1057:C59",
+      "en": "Theme: ",
+      "zh": "主题: ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1077:C47",
+      "en": "Background ON",
+      "zh": "背景已开启",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1077:C65",
+      "en": "Background OFF",
+      "zh": "背景已关闭",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1084:C76",
+      "en": "Home WiFi (internet)",
+      "zh": "家庭 Wi-Fi (互联网)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1091:C28",
+      "en": "Edit /sd/loadout.conf  ->  wifi_sta_ssid= / wifi_sta_pass= / theme=",
+      "zh": "编辑 /sd/loadout.conf  ->  wifi_sta_ssid= / wifi_sta_pass= / theme=",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1096:C74",
+      "en": "Clock (RTC)  -  type  YYYY-MM-DD HH:MM",
+      "zh": "时钟 (RTC)  -  输入  YYYY-MM-DD HH:MM",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1116:C92",
+      "en": " SET",
+      "zh": " 设置",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1123:C26",
+      "en": "Lock PIN  -  4-8 digits  (empty = off)",
+      "zh": "锁屏 PIN  -  4-8 位数字  (留空 = 关闭)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1140:C94",
+      "en": " SET",
+      "zh": " 设置",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1157:C73",
+      "en": "Theme / WiFi / Clock",
+      "zh": "主题 / Wi-Fi / 时钟",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1183:C45",
+      "en": "  Lock ON",
+      "zh": "  锁定开",
+      "flags": [],
+      "rounds": 2
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1183:C59",
+      "en": "Lock OFF",
+      "zh": "锁屏已关闭",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1192:C43",
+      "en": "Lock disabled",
+      "zh": "锁屏已禁用",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1195:C43",
+      "en": "PIN saved - active on next boot",
+      "zh": "PIN 已保存 - 下次启动生效",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1197:C30",
+      "en": "PIN must be 4-8 digits",
+      "zh": "PIN 须为 4-8 位数字",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1210:C49",
+      "en": "  Animated background: ON",
+      "zh": "  动态背景: 开",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1211:C50",
+      "en": "  Animated background: OFF",
+      "zh": "  动态背景: 关",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1225:C43",
+      "en": "Clock set",
+      "zh": "时钟已设置",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1227:C30",
+      "en": "Format: YYYY-MM-DD HH:MM (year>=2024)",
+      "zh": "格式: YYYY-MM-DD HH:MM (年份>=2024)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1248:C24",
+      "en": "OTA UPDATE",
+      "zh": "OTA 更新",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1258:C35",
+      "en": "Current: v",
+      "zh": "当前版本: v",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1266:C71",
+      "en": "Tap CHECK to look for updates",
+      "zh": "点击检查以查找更新",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1271:C51",
+      "en": " CHECK",
+      "zh": " 检查",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1272:C53",
+      "en": " UPDATE",
+      "zh": " 更新",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1289:C27",
+      "en": "Checking...",
+      "zh": "检查中...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1292:C32",
+      "en": "Update available: v",
+      "zh": "有可用更新: v",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1292:C65",
+      "en": "Up to date (v",
+      "zh": "已是最新 (v",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1297:C27",
+      "en": "Updating...\\n",
+      "zh": "更新中...\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1298:C41",
+      "en": "Error",
+      "zh": "错误",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1299:C28",
+      "en": "Tap CHECK to look for updates",
+      "zh": "点击检查以查找更新",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1334:C24",
+      "en": "ASK AI",
+      "zh": "问 AI",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1352:C47",
+      "en": "Ask something...",
+      "zh": "输入问题...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1364:C93",
+      "en": " SEND",
+      "zh": " 发送",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1367:C19",
+      "en": "Configure ai_url/ai_key/ai_model in /sd/loadout.conf, connect home WiFi, and ask.",
+      "zh": "在 /sd/loadout.conf 中配置 ai_url/ai_key/ai_model, 连接家庭 Wi-Fi, 然后提问.",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1394:C76",
+      "en": "thinking...",
+      "zh": "思考中...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1456:C24",
+      "en": "MUSIC",
+      "zh": "音乐",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1477:C69",
+      "en": "-- stopped --",
+      "zh": "-- 已停止 --",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1488:C37",
+      "en": " Prev",
+      "zh": " 上一",
+      "flags": [],
+      "rounds": 2
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1489:C48",
+      "en": " Play",
+      "zh": " 播放",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1490:C37",
+      "en": " Next",
+      "zh": " 下一",
+      "flags": [],
+      "rounds": 2
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1505:C43",
+      "en": "-- stopped --",
+      "zh": "-- 已停止 --",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1506:C66",
+      "en": " Stop",
+      "zh": " 停止",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1506:C91",
+      "en": " Play",
+      "zh": " 播放",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1551:C51",
+      "en": "No .mp3 on SD root",
+      "zh": "SD 根目录无 .mp3",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1641:C24",
+      "en": "POWER MONITOR",
+      "zh": "电源监测",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1655:C64",
+      "en": "battery -- %",
+      "zh": "电量 -- %",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1681:C24",
+      "en": "TOOLS",
+      "zh": "工具箱",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1690:C28",
+      "en": "IMU / MOTION",
+      "zh": "IMU / 运动",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1691:C28",
+      "en": "GPIO / IO",
+      "zh": "GPIO / IO",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1692:C28",
+      "en": "I2C SCAN",
+      "zh": "I2C 扫描",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1693:C28",
+      "en": "UART MONITOR",
+      "zh": "UART 监视器",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1694:C28",
+      "en": "POWER (V/A)",
+      "zh": "电源 (V/A)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1695:C28",
+      "en": "SCREEN REC",
+      "zh": "录屏",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L1930:C54",
+      "en": "  Keyboard connected",
+      "zh": "  键盘已连接",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2043:C46",
+      "en": "  LOCKED",
+      "zh": "  已锁定",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2115:C38",
+      "en": "WRONG",
+      "zh": "错误",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2207:C79",
+      "en": "Unknown",
+      "zh": "未知",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2208:C52",
+      "en": "Coming soon",
+      "zh": "即将推出",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2236:C46",
+      "en": "  REC",
+      "zh": "  录屏",
+      "flags": [],
+      "rounds": 2
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2282:C67",
+      "en": "  Keyboard connected",
+      "zh": "  键盘已连接",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2283:C67",
+      "en": "  Keyboard disconnected",
+      "zh": "  键盘已断开",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C41",
+      "en": "SUN",
+      "zh": "周日",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C47",
+      "en": "MON",
+      "zh": "周一",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C53",
+      "en": "TUE",
+      "zh": "周二",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C59",
+      "en": "WED",
+      "zh": "周三",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C65",
+      "en": "THU",
+      "zh": "周四",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C71",
+      "en": "FRI",
+      "zh": "周五",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_launcher/view/view.cpp:L2310:C77",
+      "en": "SAT",
+      "zh": "周六",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_startup_anim/app_startup_anim.cpp:L95:C31",
+      "en": "LOADING [",
+      "zh": "加载中 [",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "app/apps/app_startup_anim/app_startup_anim.cpp:L104:C40",
+      "en": "READY",
+      "zh": "就绪",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L311:C57",
+      "en": "missing name",
+      "zh": "缺少名称",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L318:C67",
+      "en": "no SD",
+      "zh": "无 SD",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L325:C67",
+      "en": "open failed",
+      "zh": "打开失败",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L339:C74",
+      "en": "write failed",
+      "zh": "写入失败",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L340:C35",
+      "en": "Saved ",
+      "zh": "已保存 ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L351:C33",
+      "en": "missing params",
+      "zh": "缺少参数",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L365:C33",
+      "en": "Saved. Rebooting to apply ...",
+      "zh": "已保存. 重启以生效 ...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L369:C33",
+      "en": "nothing to change",
+      "zh": "无变更",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L509:C18",
+      "en": "# LOADOUT config - edita y reinicia\\r\\n",
+      "zh": "# LOADOUT 配置 - 编辑后重启\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L510:C18",
+      "en": "# Password del AP LOADOUT (min 8 chars):\\r\\n",
+      "zh": "# LOADOUT 热点密码 (至少 8 字符):\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L512:C18",
+      "en": "# Tu WiFi de casa (internet / OTA):\\r\\n",
+      "zh": "# 家庭 Wi-Fi (上网 / OTA):\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L515:C18",
+      "en": "# Tema: 0=Default 1=Solarized Dark 2=Solarized Light 3=Amber Mono\\r\\n",
+      "zh": "# 主题: 0=Default 1=Solarized Dark 2=Solarized Light 3=Amber Mono\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L517:C18",
+      "en": "# Zona horaria (POSIX) para NTP. Espana: CET-1CEST,M3.5.0,M10.5.0/3\\r\\n",
+      "zh": "# NTP 时区 (POSIX). 西班牙: CET-1CEST,M3.5.0,M10.5.0/3\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L519:C18",
+      "en": "# OTA: URL del manifest latest.json de tu repo GitHub\\r\\n",
+      "zh": "# OTA: GitHub 仓库中 latest.json 更新清单的 URL\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L522:C18",
+      "en": "# Chatbot IA (endpoint OpenAI-compatible: DeepSeek/Qwen/OpenAI/Groq/Ollama)\\r\\n",
+      "zh": "# AI 聊天 (OpenAI-compatible 端点: DeepSeek/Qwen/OpenAI/Groq/Ollama)\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L527:C18",
+      "en": "# PIN de bloqueo (4-8 digitos). Vacio o 'pin=clear' = sin bloqueo.\\r\\n",
+      "zh": "# 锁屏 PIN (4-8 位数字). 留空或 'pin=clear' = 不锁屏.\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L528:C18",
+      "en": "# (recuperacion: si te bloqueas, pon pin=clear y reinicia)\\r\\n",
+      "zh": "# (恢复: 若被锁, 设 pin=clear 后重启)\\r\\n",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L629:C48",
+      "en": "Set ota_url in /sd/loadout.conf",
+      "zh": "请在 /sd/loadout.conf 中设置 ota_url",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L633:C48",
+      "en": "Connect home WiFi first",
+      "zh": "请先连接家庭 Wi-Fi",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L638:C48",
+      "en": "Manifest fetch failed",
+      "zh": "更新清单获取失败",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L645:C48",
+      "en": "Bad manifest",
+      "zh": "更新清单无效",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L650:C66",
+      "en": "ready",
+      "zh": "就绪",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L658:C44",
+      "en": "Connecting...",
+      "zh": "连接中...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L670:C48",
+      "en": "Connect failed: %s",
+      "zh": "连接失败: %s",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L679:C48",
+      "en": "Downloading & flashing... %d%%",
+      "zh": "下载并刷入中... %d%%",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L684:C52",
+      "en": "Done. Rebooting...",
+      "zh": "完成. 重启中...",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L691:C44",
+      "en": "OTA failed: %s",
+      "zh": "OTA 失败: %s",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L788:C24",
+      "en": "Set ai_url / ai_key in /sd/loadout.conf",
+      "zh": "请在 /sd/loadout.conf 中设置 ai_url / ai_key",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L791:C24",
+      "en": "Connect home WiFi first (Settings)",
+      "zh": "请先连接家庭 Wi-Fi (设置)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L818:C36",
+      "en": "Network error: ",
+      "zh": "网络错误: ",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L854:C36",
+      "en": "not configured (edit /sd/loadout.conf)",
+      "zh": "未配置 (编辑 /sd/loadout.conf)",
+      "flags": [],
+      "rounds": 1
+    },
+    {
+      "id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L856:C38",
+      "en": "  (connecting...)",
+      "zh": "  (连接中...)",
+      "flags": [],
+      "rounds": 1
+    }
+  ]
+}

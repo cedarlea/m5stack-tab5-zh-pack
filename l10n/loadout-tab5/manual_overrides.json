@@ -1,0 +1,21 @@
+{
+  "_comment": "LOADOUT 人工复核修订，优先于 Qwen4 译文生效。主题名翻译后需同步 L1043 的缩写比较逻辑（Solarized 前缀保留 10 字节不变，substr(10) 仍然正确）。L966 因含 getSettingStr 被规则跳过，此处补译标签。",
+  "overrides": [
+    {"id": "app/apps/app_launcher/view/view.cpp:L50:C6",  "subs": [["Solarized Dark", "Solarized 深色"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L51:C6",  "subs": [["Solarized Light", "Solarized 浅色"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L52:C6",  "subs": [["Amber Mono", "琥珀单色"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1043:C28", "subs": [["Amber Mono", "琥珀单色"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1043:C47", "subs": [["Amber", "琥珀"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L966:C24", "subs": [["  Pass:  ", "  密码:  "]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L653:C19", "subs": [["Rename: edit, Enter = OK, Esc = cancel", "重命名: 编辑后 Enter = 确定, Esc = 取消"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1183:C45", "subs": [["  Lock ON", "  锁屏已开启"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1266:C71", "subs": [["Tap CHECK to look for updates", "点击[检查]查找更新"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1299:C28", "subs": [["Tap CHECK to look for updates", "点击[检查]查找更新"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1488:C37", "subs": [[" Prev", " 上一首"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1490:C37", "subs": [[" Next", " 下一首"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L2115:C38", "subs": [["WRONG", "PIN 错误"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L2236:C46", "subs": [["  REC", "  录制中"]]},
+    {"id": "app/apps/app_launcher/view/view.cpp:L1000:C22", "subs": [["developed by", "开发"]]},
+    {"id": "platforms/tab5/main/hal/components/hal_wifi.cpp:L515:C18", "subs": [["# Tema: 0=Default 1=Solarized Dark 2=Solarized Light 3=Amber Mono", "# 主题: 0=默认 1=Solarized 深色 2=Solarized 浅色 3=琥珀单色"]]}
+  ]
+}
