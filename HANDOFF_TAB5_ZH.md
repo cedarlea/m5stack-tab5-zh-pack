@@ -78,6 +78,43 @@ D:\deep seek work\h1_work\dist\
 
 ---
 
+## 二·五、最快的验证路径：TF 卡 + LOADOUT（已就位）
+
+Tab5 的 TF 卡（电脑上挂载为 `F:`，卷标 `TAB5_SD`，256 GB FAT32）里原本就放着 LOADOUT 启动器和一整套原版英文固件（`Bruce-v1.17-tab5.bin`、`Tab5-OS-LVGL.bin`、`tab5-cyberdeck-v1.5.0.bin` 等约 20 个）。
+
+LOADOUT 自带「SD-Card 文件扫描」面板，会把卡根目录下所有 `.bin` 列成可点击条目（绿色播放图标 = 可启动），点击后走 `GetHAL()->bootFirmware("/sd/<name>")`，**把该 bin 写入备用 OTA 槽（`ota_0` 偏移 `0x20000`，槽大小 `0x6E0000`）并重启**；因为不打 `esp_ota_mark_app_valid` 标记，下次复位 bootloader 会回滚到 LOADOUT。源码位置：
+
+```
+app/apps/app_launcher/view/panel_sd_card.cpp   panel + is_bin() + boot_fw()
+app/hal/hal.h:361                              bootFirmware 契约注释
+platforms/tab5/partitions.csv                  ota_0/ota_1 各 0x6E0000
+```
+
+**已把这 9 个纯 App 镜像拷到卡根目录**（校验和已与 dist 源文件比对一致）：
+
+| 卡内文件名 | 字节数 | 对应项目 |
+| --- | --- | --- |
+| `zh-loadout.bin` | 3,727,344 | LOADOUT |
+| `zh-portable_terminal.bin` | 2,806,000 | portable_terminal |
+| `zh-tab5-os.bin` | 3,839,536 | tab5-os |
+| `zh-tab5-devos.bin` | 3,684,480 | tab5-devOS |
+| `zh-espkvm-term.bin` | 2,506,864 | espkvm-term |
+| `zh-userdemo.bin` | 5,894,208 | M5Tab5-UserDemo |
+| `zh-keyboard.bin` | 1,002,256 | M5Tab5-Keyboard |
+| `zh-webradio.bin` | 1,283,232 | P4 WebRadio |
+| `zh-carplay.bin` | 2,211,648 | CarPlay-Tab5 |
+
+全部小于槽上限 7,208,960 字节，可直接点选。**原版英文固件一个都没改没删**，随时点回去做对照。
+
+注意事项（接手时必须知道）：
+
+- 这条路径**要求机器上已经跑着 LOADOUT**。若当前不是，先用第三章的 esptool 方式刷一次整片 LOADOUT 镜像。
+- 卡里放的必须是**纯 App 镜像**（`dist/<项目>/*-zh.bin`，偏移 `0x20000`），不能放 `*-factory.bin`。整片镜像用 esptool 从 `0x0` 刷，两者不可混用。
+- 卡根目录有 `loadout.conf` 和 `tab5_config.json`，内含用户的 WiFi SSID/密码和一个局域网桥接地址。**这两个文件不要外传、不要进任何 Git 仓库、不要写进公开文档**；`loadout.conf` 里的 `ota_url` 指向上游 `0day1day/loadout-tab5`，是 devOS 那条「检查更新会换回英文版」问题的同源机制。
+- 用户设备上装的 LOADOUT 是**原版**还是中文版尚未确认（这次只发了汉化包的整片镜像，未核实设备当前状态）。若机器上跑的是英文原版 LOADOUT，点 `zh-loadout.bin` 可升到中文版；若已经是中文版，再点会循环写同一槽，无害。
+
+---
+
 ## 三、刷写方法
 
 > **最省事的做法：直接用 `D:\Tab5_刷机包\刷机.bat`。** 它把下面这些命令全封装好了——自动列串口、自动备份、可选擦除、写入后自动校验。手工刷再往下看。
@@ -241,10 +278,11 @@ D:\deep seek work\m5stack-tab5-zh-pack\toolchain\  共用工具链
 
 用户当前的目标只有一个：**能在 Tab5 上刷上、能跑**。所以接手后的第一优先级不是发版，是上机验证。
 
-1. 用 `D:\Tab5_刷机包\刷机.bat` 先刷 **LOADOUT**，确认线、驱动、备份、写入这一整条链路是通的（LOADOUT 是唯一真机验证过的版本，出问题一定是环境问题）。
-2. 再刷 **portable_terminal**（字体方案最复杂，缺字补齐方案的风险集中在这里）和 **tab5-os**（逻辑耦合最多）。这两个过了，就说明整套汉化方法可用。
-3. 按第四节逐项对照，把界面问题截图或描述发回，比对照英文原版判断是排版问题还是翻译问题。
-4. 上机验证全部通过后再回头处理第五节：发 tab5-devos 的 Release、传 espkvm-term、补第三方声明、私有转公开。
-5. 最后才推进 tab5-pc、tab5-web-display 等剩余项目。
+1. **优先用 TF 卡点选（第二·五章）**：把卡插回 Tab5，进 LOADOUT 的 SD 扫描面板，点 `zh-portable_terminal.bin`、`zh-tab5-os.bin` 就能逐一切换验证，不用连电脑、不用备份（复位即回 LOADOUT）。这是最快、最安全的验证方式。
+2. 只有当机器上当前没有 LOADOUT 时，才改用 `D:\Tab5_刷机包\刷机.bat` 刷一次整片 LOADOUT（这也是唯一真机验证过的版本，出问题一定是线/驱动/串口这类环境问题）。
+3. 卡内方式验完一遍后，再用 esptool 刷整片镜像复核一次，确认 factory 镜像本身也没问题（整片镜像会覆盖 NVS，能暴露「依赖旧配置才正常」这类问题）。
+4. 按第四节逐项对照，把界面问题截图或描述发回，比对照英文原版判断是排版问题还是翻译问题。
+5. 上机验证全部通过后再回头处理第五节：发 tab5-devos 的 Release、传 espkvm-term、补第三方声明、私有转公开。
+6. 最后才推进 tab5-pc、tab5-web-display 等剩余项目。
 
 用户的原话是「出问题严重我要交给 antigravity」，所以本文档要能独立支撑接手：环境、路径、偏移、验收点、踩过的坑都在上面。
