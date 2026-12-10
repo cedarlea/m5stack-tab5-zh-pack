@@ -20,6 +20,9 @@
 //   - Physical 433 hotkey -> Bridge Webhook (/api/rf_event -> Feishu/NAS)
 // ============================================================================
 
+// Keep LOADOUT OTA rollback active: pressing Reset returns cleanly to LOADOUT.
+extern "C" bool verifyRollbackLater() { return true; }
+
 namespace {
 
 static constexpr const char* SIGNALS_PATH = "/rf433_signals.json";

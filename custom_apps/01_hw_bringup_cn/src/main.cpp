@@ -13,6 +13,9 @@
 //   4. Unit RF433T (TX GPIO53 Yellow) & Unit RF433R (RX GPIO54 White) via RMT v2
 // ============================================================================
 
+// Keep LOADOUT OTA rollback active: pressing Reset returns cleanly to LOADOUT.
+extern "C" bool verifyRollbackLater() { return true; }
+
 namespace {
 
 m5::M5Tab5Keyboard g_kb;

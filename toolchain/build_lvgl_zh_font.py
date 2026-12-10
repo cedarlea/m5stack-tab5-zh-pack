@@ -59,7 +59,7 @@ def main() -> int:
         name = f"lv_font_zh_{size}"
         dst = out / f"{name}.c"
         cmd = [conv, "--font", a.font, "--symbols", chars, "--size", str(size), "--bpp", str(a.bpp),
-               "--format", "lvgl", "--lv-include", "lvgl.h", "--lv-font-name", name,
+               "--no-compress", "--format", "lvgl", "--lv-include", "lvgl.h", "--lv-font-name", name,
                "--lv-fallback", f"lv_font_montserrat_{size}", "-o", str(dst)]
         r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
         if r.returncode != 0:
