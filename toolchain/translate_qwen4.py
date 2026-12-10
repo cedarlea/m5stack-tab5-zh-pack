@@ -38,7 +38,7 @@ SYSTEM_PROMPT = """你是嵌入式掌机（M5Stack Tab5，5 英寸 1280x720 屏�
 1. 只返回一个严格合法的 JSON 对象，key 与输入完全相同，value 为译文；不要解释，不要代码块。
 2. 译文精简短小（按钮文字尽量 2~5 个汉字），不得比原文更占屏幕宽度。
 3. 严禁修改、删除、调换或新增任何 C printf 占位符（%s %d %u %lu %ld %06lX %.2f %% 等），顺序必须与原文一致。
-4. 严禁修改转义符（\\n \\" 等）；原文中的单引号 '、方括号 [ ]、箭头 ->、竖线 | 必须原样保留且数量不变。
+4. 严禁修改转义符（\\n \\" 等）；原文中作引号用的单引号 '、方括号 [ ]、箭头 ->、竖线 | 必须原样保留且数量不变（英文缩写/所有格里的撇号如 can't、Tab5's 不算引号，正常翻译即可）。
 5. 原文首尾的空格必须保留；很多条目是会被程序拼接的字符串片段，请结合上下文翻译片段本身。
 6. 所有数字、十六进制值（如 0x6D）、引脚名（如 GPIO54）、型号与协议名保持不变。
 7. 标点一律使用半角（, : ( ) ! ? .），不要用全角标点。
@@ -92,14 +92,20 @@ def autofix(en: str, zh: str) -> str:
     return zh
 
 
+# English contractions / possessives (can't, Tab5's, teams') are prose, not quoting;
+# they must not be counted, otherwise every such string falls back to English.
+APOS_WORD_RE = re.compile(r"(?<=[A-Za-z0-9])'(?=[A-Za-z])|(?<=[A-Za-z]s)'(?=[\s.,:;)]|$)")
+
+
 def qa(en: str, zh: str, protected: list[str]) -> tuple[list[str], list[str]]:
     hard, soft = [], []
     if PH_RE.findall(en) != PH_RE.findall(zh):
         hard.append(f"占位符不一致: 原文 {PH_RE.findall(en)} 译文 {PH_RE.findall(zh)}")
     if ESC_RE.findall(en) != ESC_RE.findall(zh):
         hard.append("转义符不一致")
+    en_q, zh_q = APOS_WORD_RE.sub("", en), APOS_WORD_RE.sub("", zh)
     for ch in "'[]":
-        if en.count(ch) != zh.count(ch):
+        if en_q.count(ch) != zh_q.count(ch):
             hard.append(f"符号 {ch} 数量不一致")
     if "\n" in zh:
         hard.append("译文含真实换行")
