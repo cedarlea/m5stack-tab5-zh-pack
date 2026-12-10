@@ -1,0 +1,221 @@
+# M5Stack Tab5 汉化固件 · 交接文档（给 Antigravity）
+
+生成时间：2026-12-10 · 目标：让这些汉化固件在你的 Tab5（ESP32-P4）上跑起来，并接手剩余工作。
+
+---
+
+## 一、现状总览
+
+已汉化完成、编译通过、验签通过的项目共 **8 个**。其中 7 个已发布到 GitHub，**tab5-devos 只推了源码仓库、Release 尚未发布**（上次发布动作被中止）。espkvm-term 已编译、尚未上传。
+
+| 项目 | 上游 | 协议 | 固件 | 发布状态 |
+| --- | --- | --- | --- | --- |
+| LOADOUT 启动器 | 上游 MIT | MIT | 完整镜像 + 纯 App | 正式版 v1.0.0-zh2（已真机验证） |
+| UserDemo | m5stack | MIT | 完整镜像 + 纯 App | 预发布 zh1 |
+| Keyboard UserDemo | m5stack | MIT | 完整镜像 + 纯 App | 预发布 zh1 |
+| Webradio | m5stack | MIT | 完整镜像 + 纯 App | 预发布 zh1 |
+| CarPlay-Tab5 | 上游 GPL | GPL-3.0 | 完整镜像 + 纯 App | 预发布 zh1（已去除认证材料） |
+| portable_terminal | 上游 BSL | BSL-1.0 | 完整镜像 + 纯 App | 预发布 zh1（私有仓库） |
+| tab5-os | 上游 MIT | MIT | 完整镜像 + 纯 App | 预发布 zh1（私有仓库） |
+| tab5-devOS | domgrimm | MIT | 完整镜像 + 纯 App | **仅私有源码仓库，Release 未发** |
+| espkvm-term | espkvm | Apache-2.0 | 完整镜像 + 纯 App | **本地已编译，未上传** |
+
+一个关键前提：**所有固件都还没在真机上跑过**（只有 LOADOUT 是正式版）。验签只证明镜像是合法、完整、芯片匹配的 ESP32-P4 应用镜像，不证明界面排版、字体、功能都正常。所以下面每个都给了上机重点。
+
+---
+
+## 二、固件在哪
+
+### 2.1 本地目录（已打包，可直接刷）
+
+```
+D:\deep seek work\h2_work\dist\
+  loadout-tab5\            （LOADOUT，正式版，见其 Release）
+  M5Tab5-UserDemo\         m5tab5-userdemo-zh-factory.bin / .bin
+  M5Tab5-Keyboard-UserDemo\ m5tab5-keyboard-userdemo-zh-factory.bin / .bin
+  esp32-p4-webradio\       p4-webradio-tab5-zh-factory.bin / .bin
+  CarPlay-Tab5\            carplay-tab5-zh-factory.bin / .bin
+  portable_terminal\       p4-portable_terminal-zh-factory.bin / .bin
+  tab5-os\                 p4-tab5-os-zh-factory.bin / .bin + fonts/
+  tab5-devos\              p4-tab5-devos-zh-factory.bin / .bin
+  espkvm-term\             p4-espkvm-term-zh-factory.bin / .bin
+```
+
+每个目录都有 `SHA256SUMS.txt`，刷前可先核对。
+
+### 2.2 GitHub（已发布的 7 个）
+
+| 仓库 | Release 标签 |
+| --- | --- |
+| https://github.com/cedarlea/loadout-tab5-zh | v1.0.0-zh2 |
+| https://github.com/cedarlea/M5Tab5-UserDemo-zh | zh1 |
+| https://github.com/cedarlea/M5Tab5-Keyboard-UserDemo-zh | zh1 |
+| https://github.com/cedarlea/esp32-p4-webradio-zh | zh1 |
+| https://github.com/cedarlea/CarPlay-Tab5-zh | zh1 |
+| https://github.com/cedarlea/portable_terminal-zh | zh1（私有） |
+| https://github.com/cedarlea/tab5-os-zh | zh1（私有） |
+| https://github.com/cedarlea/tab5-devos-zh | 无 Release（私有） |
+| https://github.com/cedarlea/m5stack-tab5-zh-pack | 汉化工具链与数据总仓 |
+
+搜索建议：固件名里的 `p4-` 是 ESP32-P4 机型标识。
+
+---
+
+## 三、刷写方法
+
+所有项目同一套流程。**刷前务必备份整片 Flash**（Tab5 是 16 MB）：
+
+```
+esptool --chip esp32p4 -p <COM口> read_flash 0 0x1000000 backup.bin
+```
+
+刷整片镜像（推荐，一次到位）：
+
+```
+esptool --chip esp32p4 -p <COM口> -b 460800 write-flash 0x0 <xxx-factory.bin>
+```
+
+### 各项目刷写地址
+
+| 项目 | 整片镜像偏移 | 纯 App 偏移 | 说明 |
+| --- | --- | --- | --- |
+| LOADOUT | `0x0` | `0x20000` | 整片会覆盖原有固件与 NVS；SD 卡有 `loadout.conf` 时开机会自动导入 |
+| UserDemo | `0x0` | `0x10000` | |
+| Keyboard UserDemo | `0x0` | `0x10000` | 需插 M5Unit-KEYBOARD |
+| Webradio | `0x0` | `0x10000` | |
+| CarPlay-Tab5 | `0x0` | `0x10000` | |
+| portable_terminal | `0x0` | `0x10000` | |
+| tab5-os | `0x0` | `0x10000` | 整片含预置应用包（apps 分区在 0x410000，4 MB） |
+| tab5-devos | `0x0` | `0x20000` | 分区同上游：factory / ota_0 / ota_1 各 4 MB |
+| espkvm-term | `0x0` | `0x20000` | 切槽用，无 factory 分区 |
+
+不确定时以各 Release 说明或 `dist/<项目>/SHA256SUMS.txt` 旁边记录为准。
+
+---
+
+## 四、上机后各看什么（按风险排序）
+
+### 4.1 优先验证（涉及架构或功能可能受影响）
+
+**portable_terminal**
+- 原日文字体缺 45 个简体字，方案是「组合字体」：只补缺字，其余全部转发原字体，纵向度量继承，所以排版理论上不变。
+- 重点：菜单、状态栏、锁屏是否缺字；20/24/28/36 号字在按钮里是否挤压或溢出；启动进度条的中文是否被截断（已改成按像素在 UTF-8 边界截断）。
+
+**tab5-os**
+- 界面原来是葡萄牙语，337 处回填。四字号中文字体做主字体、latin1 做回退，行高逐字号对齐。
+- 重点：顶栏/状态栏是否溢出；屏保日期中文语序（`年月日`）；**图库删除按钮**（标签和 `strcmp` 成对改了，删照片要确认能用）；长中文文件名截断。
+
+**tab5-devOS**
+- 2302 条文案、709 个汉字，7 个字号的 CJK 字体，固件 3.51 MiB（4 MB 槽位剩约 0.49 MiB）。
+- 重点：顶栏/HUD 溢出；启动器分页按钮（「上页」「下页」是人工压窄的）；设置页各分组；终端/编辑器里中文是否显示（等宽字体接了中文回退）。
+- **注意**：应用内的「检查更新」读上游清单，会提示有新构建，装了就换回英文版。要留在中文版就别点安装。
+
+**espkvm-term**
+- 164 条文案。原字体（Barlow Condensed + 图标）做主字体，中文作为回退补在 `font_zh_*`，界面代码没改。
+- 重点：设备页/设置页按钮文字是否被裁（这些按钮是窄体大写，中文更宽）；标题字体 44 号只做了 6 个标题字，且为塞进行框缩到 40 px。
+- 需插 M5Unit-KEYBOARD，并且要有一台 ESP-KVM 设备才能真正验画面。
+
+### 4.2 常规验证
+
+- **LOADOUT**：已在真机验证，正式版。若仍要看，重点锁屏 PIN 键盘、网页控制台中文。
+- **UserDemo / Keyboard / Webradio**：字形数、字体列表已修过，重点看是否有缺字方块、列表行是否溢出。
+- **CarPlay-Tab5**：已删掉上游的 Apple MFi 认证材料（私钥/证书），所以**是「无认证构建」**，实际连 CarPlay 设备可能不可用——这是合规取舍，不是 bug。
+
+### 4.3 通用检查项
+- 有没有显示成空心方框的字符（说明该字没进字库）。
+- 有没有半截汉字（说明缓冲区按字节截断了）。
+- 长中文标签是否溢出或被裁。
+
+发现具体问题时，把「哪个项目 + 哪个页面 + 截图 + 期望文字」发回来，改完重新生成字库并重编即可；相关脚本都在各仓库的 `l10n/<项目>/` 下，可重复执行。
+
+---
+
+## 五、还没做完的事
+
+### 5.1 立即可做（不需要你决策）
+
+1. **发布 tab5-devos 的 Release**：源码已推到私有仓库 `cedarlea/tab5-devos-zh`（提交 c42586a）。固件和说明在 `h2_work\dist\tab5-devos\`，附件应为：两个 `.bin`、`SHA256SUMS.txt`、`LICENSE-tab5-devos-MIT.txt`、`LICENSE-NotoSansSC-OFL.txt`、`THIRD_PARTY_NOTICES.zh-CN.md`。标签建议 `zh1`，预发布。
+2. **上传 espkvm-term**：固件在 `dist\espkvm-term\`，但源码树还没导出成公开/私有仓库（流程见下）。注意它依赖同级目录的 `espkvm` 仓库提供 microlink，README 里已说明。
+3. **给 portable_terminal、tab5-os 的 zh1 Release 补第三方组件声明**：之前公开的几个项目 Release 都附了 `THIRD_PARTY_NOTICES`，这两个漏了。附件补传即可，不用重发。
+4. **更新总仓** `m5stack-tab5-zh-pack` 的 README 与路线图到 H2–H4。
+
+### 5.2 需要你决策
+
+- **私有转公开**：portable_terminal-zh、tab5-os-zh、tab5-devos-zh 目前都是私有。之前说过「先私有加速，全完成后再公开」，需要你确认何时转公开（转之前最好把三个仓库的历史压一下，因为早期提交里有过本机路径，虽然已在新提交里清掉，但历史里还留着）。
+- **上游提 Issue/PR**：目前没做，需要你授权。
+
+### 5.3 还没开始的项目（8 个）
+
+| 项目 | 协议 | 预估难度 |
+| --- | --- | --- |
+| tab5-pc | MIT | 中 |
+| tab5-web-display | MIT，Arduino | 中（Arduino 工程，构建方式不同） |
+| Bruce | AGPL | 高（约 2500–3000 条文案，且没有 i18n 框架） |
+| OrcSDR | AGPL | 高（`ui/main.cpp` 约 2 万行） |
+| Media-Player（Rust） | 待核 | 中 |
+| Screen-Streamer（Rust） | 待核 | 中 |
+| ADB（Rust） | 待核 | 中 |
+
+**明确不做**：DECK//OS、M5Tab-Macintosh、NES——这三个上游没有 LICENSE，按「无 LICENSE 不公开发布」的红线排除。
+
+---
+
+## 六、汉化的做法（接手时需要知道）
+
+统一流水线，工具链在 `m5stack-tab5-zh-pack\toolchain`：
+
+```
+extract_strings.py     提取界面字面量（只取真正上屏的调用上下文）
+translate_qwen4.py     本地 Qwen 翻译 + 质检（占位符/转义符/数字/宽度）
+apply_translations.py  按 (文件:行:列) 精确回填，位置不符整体不写
+<项目>/patches.py      代码级补丁，逐条断言匹配次数，不符整体不写
+<项目>/build_zh_fonts.py 生成中文字库（只含实际用到的字）
+```
+
+三条铁律：
+
+1. **日志、NVS 键名、JSON 字段、文件路径、协议标识、命令/按键名一律不翻**——它们是数据不是文案。
+2. **被用于 `strcmp`/持久化的字符串不能单独翻译**，必须和比较/序列化两边一起改，或者干脆保持英文。devos 的 `BTYPES`（JSON/Text/Form/Raw）就是这样保留的。
+3. **中文 UTF-8 每字 3 字节**，写入定长缓冲区的译文要核算长度；每个项目都做过这项核查。
+
+字体授权：字库全部来自思源黑体（Noto Sans SC Regular 2.004，SIL OFL 1.1），未使用保留字体名，OFL 全文随字形文件一起提供。这是每个仓库都检查过的合规项。
+
+---
+
+## 七、曾经踩过的坑（环境层面）
+
+这些问题都已修好，但如果从零重装环境会再遇到：
+
+1. **ESP-IDF 6.1.1 的 15 个子模块是空的**（mbedtls、lwip、wifi 等），这套环境之前其实编不了任何项目。已按锁定提交补齐。
+2. **项目路径含空格编不过**：`esp_ipa` 按空格拆参数、`esp_audio_codec` 用 `"-L <dir>"` 链接写法。tab5-os 那两处改在 `managed_components/` 里（该目录被 gitignore，重装依赖会覆盖），所以改动也写进了文档。
+3. **构建脚本环境**：IDF 激活脚本必须在子作用域之外 dot-source，且要先清掉 `MSYSTEM` 等变量，否则在 MSYS 环境下会拒绝激活。共用封装脚本在 `D:\Espressif\idf_build.ps1`。
+4. **断电会导致组件缓存损坏**：这次断电后 espkvm-term 的组件和下载缓存有 698 个文件变成全零，表现是 CMake 报「`.component_hash` 或 `CHECKSUMS.json` 无法解析」。清掉缓存目录重下即可。
+5. **GitHub 推送权限**：现有凭据没有 `workflow` 权限，所以所有仓库都删掉了 `.github/workflows/`，并在各 README 里写明差异。
+6. **带子模块的仓库不要直接推**：做法是导出干净源码树、重新 `git init` 再推，子模块保留在 `.gitmodules` 里但不内联。
+
+---
+
+## 八、本地素材位置
+
+```
+D:\deep seek work\h2_work\
+  <项目>\                 各项目源码（含汉化改动）
+  <项目>\l10n\<项目>\     该项目的翻译数据、脚本、核查记录
+  dist\<项目>\            发布包
+  make_idf_dist.py        打包（合并整片镜像 + 校验 App 段逐字节一致 + SHA256）
+  export_pub.py           导出干净源码树 + 泄漏扫描（本机路径、密钥、.bin）
+  collect_licenses.py     汇总第三方组件协议，生成 Release 用声明
+D:\Espressif\             构建封装脚本与日志
+D:\deep seek work\m5stack-tab5-zh-pack\toolchain\  共用工具链
+```
+
+`export_pub.py` 会自动扫 `D:\deep seek work`、`C:\Users\cedarlea`、私钥头、各种 token、`192.168.x.x`，导出前建议都跑一次。
+
+---
+
+## 九、建议的下一步顺序
+
+1. 挑 2–3 个优先上机：建议先 **portable_terminal**（字体方案最复杂，风险最高）和 **tab5-os**（逻辑耦合最多），这两个过了说明整套方法可行。
+2. 按第四节逐项验收，把问题发回。
+3. 同时可以把 tab5-devos 的 Release 发掉、espkvm-term 上传。
+4. 之后再推进 tab5-pc、tab5-web-display 等剩余项目。
