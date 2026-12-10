@@ -26,11 +26,26 @@
 
 ## 二、固件在哪
 
-### 2.1 本地目录（已打包，可直接刷）
+### 2.1 一键刷机包（推荐，给非技术操作者用）
+
+```
+D:\Tab5_刷机包\
+  刷机.bat          双击运行：选项目 → 填 COM 口 → 自动备份 → 自动擦除 → 自动写入校验
+  先看我.md         三步操作说明 + 已知限制
+  SHA256SUMS.txt    9 个固件的校验和
+  firmware\        9 个整片镜像（8 个汉化项目 + LOADOUT）
+```
+
+要点：
+- 文件夹放在 D 盘根目录，**路径不带空格**。bat 路径含空格会被 cmd 拆分，挪动后可能失效。
+- 脚本用 GBK 编码保存、不执行 `chcp`（实测 `chcp` 会吞掉重定向输入，导致 `set /p` 读空）。
+- esptool 固定指向 `D:\Espressif\tools\python_env\idf6.1_py3.13_env\Scripts\esptool.exe`（v5.7.0）。
+- 备份输出到 `D:\Tab5_刷机包\backup_tab5_<时间戳>.bin`，16 MB 整片。
+
+### 2.2 原始产物目录
 
 ```
 D:\deep seek work\h2_work\dist\
-  loadout-tab5\            （LOADOUT，正式版，见其 Release）
   M5Tab5-UserDemo\         m5tab5-userdemo-zh-factory.bin / .bin
   M5Tab5-Keyboard-UserDemo\ m5tab5-keyboard-userdemo-zh-factory.bin / .bin
   esp32-p4-webradio\       p4-webradio-tab5-zh-factory.bin / .bin
@@ -39,11 +54,13 @@ D:\deep seek work\h2_work\dist\
   tab5-os\                 p4-tab5-os-zh-factory.bin / .bin + fonts/
   tab5-devos\              p4-tab5-devos-zh-factory.bin / .bin
   espkvm-term\             p4-espkvm-term-zh-factory.bin / .bin
+D:\deep seek work\h1_work\dist\
+  loadout-tab5-zh-v1.0.0-zh2-factory.bin / .bin
 ```
 
 每个目录都有 `SHA256SUMS.txt`，刷前可先核对。
 
-### 2.2 GitHub（已发布的 7 个）
+### 2.3 GitHub（已发布的 7 个）
 
 | 仓库 | Release 标签 |
 | --- | --- |
@@ -63,10 +80,13 @@ D:\deep seek work\h2_work\dist\
 
 ## 三、刷写方法
 
+> **最省事的做法：直接用 `D:\Tab5_刷机包\刷机.bat`。** 它把下面这些命令全封装好了——自动列串口、自动备份、可选擦除、写入后自动校验。手工刷再往下看。
+
+
 所有项目同一套流程。**刷前务必备份整片 Flash**（Tab5 是 16 MB）：
 
 ```
-esptool --chip esp32p4 -p <COM口> read_flash 0 0x1000000 backup.bin
+esptool --chip esp32p4 -p <COM口> read-flash 0 0x1000000 backup.bin
 ```
 
 刷整片镜像（推荐，一次到位）：
@@ -131,6 +151,10 @@ esptool --chip esp32p4 -p <COM口> -b 460800 write-flash 0x0 <xxx-factory.bin>
 ---
 
 ## 五、还没做完的事
+
+### 5.0 优先级说明
+
+用户明确表示：以「能在 Tab5 上跑起来」为唯一目标，不关心发布流程。所以 5.1 里的事项**全部排在真机验证之后**，不要为了发版阻塞上机。
 
 ### 5.1 立即可做（不需要你决策）
 
@@ -215,7 +239,12 @@ D:\deep seek work\m5stack-tab5-zh-pack\toolchain\  共用工具链
 
 ## 九、建议的下一步顺序
 
-1. 挑 2–3 个优先上机：建议先 **portable_terminal**（字体方案最复杂，风险最高）和 **tab5-os**（逻辑耦合最多），这两个过了说明整套方法可行。
-2. 按第四节逐项验收，把问题发回。
-3. 同时可以把 tab5-devos 的 Release 发掉、espkvm-term 上传。
-4. 之后再推进 tab5-pc、tab5-web-display 等剩余项目。
+用户当前的目标只有一个：**能在 Tab5 上刷上、能跑**。所以接手后的第一优先级不是发版，是上机验证。
+
+1. 用 `D:\Tab5_刷机包\刷机.bat` 先刷 **LOADOUT**，确认线、驱动、备份、写入这一整条链路是通的（LOADOUT 是唯一真机验证过的版本，出问题一定是环境问题）。
+2. 再刷 **portable_terminal**（字体方案最复杂，缺字补齐方案的风险集中在这里）和 **tab5-os**（逻辑耦合最多）。这两个过了，就说明整套汉化方法可用。
+3. 按第四节逐项对照，把界面问题截图或描述发回，比对照英文原版判断是排版问题还是翻译问题。
+4. 上机验证全部通过后再回头处理第五节：发 tab5-devos 的 Release、传 espkvm-term、补第三方声明、私有转公开。
+5. 最后才推进 tab5-pc、tab5-web-display 等剩余项目。
+
+用户的原话是「出问题严重我要交给 antigravity」，所以本文档要能独立支撑接手：环境、路径、偏移、验收点、踩过的坑都在上面。
